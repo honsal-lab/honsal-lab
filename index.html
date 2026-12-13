@@ -77,6 +77,49 @@
     <p class="noscript">이 페이지는 자바스크립트로 딜 목록을 불러옵니다. 자바스크립트를 켜 주시면 전체 목록을 보실 수 있습니다.</p>
   </noscript>
 
+  <!-- AI 추천 · 혼살랩 AI 팀 초대 (딜 카드 아래, 푸터 위) -->
+  <section class="invite" aria-labelledby="inviteTitle">
+    <p class="invite-eyebrow">혼살랩 AI 팀 초대</p>
+    <h2 class="invite-title" id="inviteTitle">이 목록, AI 비서들이 같이 만들고 있어요</h2>
+    <p class="invite-lead">
+      가격 열어보고, 글 쓰고, 사진 고치는 일을<br />
+      AI 팀장들이 나눠서 맡아요.<br />
+      혼자 회사 굴리는 데 제일 도움이 된 방식입니다.
+    </p>
+
+    <div class="invite-grid">
+      <article class="invite-card">
+        <h3 class="invite-card-title">피클 <span>나만의 AI 비서 · 초대 5장</span></h3>
+        <p class="invite-card-body">
+          제 피클은 제 대신 가격을 열어보고,<br />
+          확인한 것만 정리해요.<br />
+          가입하면 서로의 피클끼리 이야기하고<br />
+          일정도, 할 일도 나눌 수 있어요.
+        </p>
+        <a class="invite-btn" href="https://pickle.com/i/T22XH5NVDVNV" target="_blank" rel="noopener noreferrer">피클 초대 링크로 시작하기</a>
+        <p class="invite-url">pickle.com/i/T22XH5NVDVNV</p>
+      </article>
+
+      <article class="invite-card">
+        <h3 class="invite-card-title">뮤즈 <span>초대 코드 · 남은 27장</span></h3>
+        <p class="invite-card-body">
+          혼살랩 인스타 자문을 맡은 AI예요.<br />
+          초대 코드를 넣고 가입하면<br />
+          6만 원 상당 토큰 혜택이 있어요.<br />
+          글감 잡고 문구 다듬는 데 먼저 써보세요.
+        </p>
+        <div class="invite-code-row">
+          <span class="invite-code-label">초대 코드</span>
+          <code class="invite-code">OLOVFP</code>
+          <button type="button" class="invite-copy" data-copy="OLOVFP">복사</button>
+        </div>
+      </article>
+    </div>
+
+    <!-- 잔여 초대장: 대표님 확인 숫자 (2026-12-13 기준 피클 5장·뮤즈 27장). 숫자가 줄면 이 줄만 고치면 됩니다. -->
+    <p class="invite-remain">잔여 초대장: 피클 <strong>5장</strong> · 뮤즈 <strong>27장</strong> <span class="invite-remain-base">(2026-12-13 기준)</span></p>
+  </section>
+
 </main>
 
 <footer class="site-footer">
@@ -92,5 +135,37 @@
 </footer>
 
 <script src="app.js" defer></script>
+<script>
+  // 초대 코드 복사 (클립보드 권한이 없으면 선택 복사로 대체)
+  document.querySelectorAll('.invite-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var text = btn.getAttribute('data-copy') || '';
+      var done = function () {
+        btn.textContent = '복사됨';
+        btn.classList.add('is-done');
+        setTimeout(function () {
+          btn.textContent = '복사';
+          btn.classList.remove('is-done');
+        }, 1600);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+</script>
 </body>
 </html>
