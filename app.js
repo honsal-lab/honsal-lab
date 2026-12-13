@@ -111,6 +111,26 @@
     row("검증", deal.verifiedBy);
     row("링크", deal.linkType);
 
+    var headline = el("div", { class: "card-lead-body" }, [
+      el("h2", { text: deal.title }),
+      options,
+      deal.summary ? el("p", { class: "summary", text: deal.summary }) : null
+    ]);
+
+    var lead = deal.image
+      ? el("div", { class: "card-lead" }, [
+          el("div", { class: "card-media" }, [
+            el("img", {
+              src: deal.image,
+              alt: deal.imageAlt || (deal.title + " 상품 사진"),
+              loading: "lazy",
+              decoding: "async"
+            })
+          ]),
+          headline
+        ])
+      : el("div", { class: "card-lead card-lead-plain" }, [headline]);
+
     var cta = el("a", {
       class: "card-cta",
       href: deal.url,
@@ -124,9 +144,7 @@
 
     return el("article", { class: "card", "data-id": deal.id || deal.title }, [
       top,
-      el("h2", { text: deal.title }),
-      options,
-      deal.summary ? el("p", { class: "summary", text: deal.summary }) : null,
+      lead,
       el("div", { class: "price-block" }, priceChildren),
       deal.priceBasis ? el("p", { class: "price-basis", text: deal.priceBasis }) : null,
       meta,
