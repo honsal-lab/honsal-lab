@@ -41,12 +41,15 @@ python3 -m http.server 8000
   "normalPrice": 13639,
   "discountPercent": 20.1,
   "tier": "20",
-  "seller": "쿠팡",
-  "linkType": "캐치셀 제휴 링크",
+  "seller": "캐치셀",
+  "linkType": "제휴 링크",
   "shipping": "무료배송",
-  "priceBasis": "평소가 근거 (예: 쿠팡 3주 평균가 13,639원 대비 약 20.1% 할인)",
+  "conditions": "쿠폰·회원 조건 없음 · 1회 최대 10개",
+  "stock": "판매 중",
+  "priceBasis": "평소가 근거 (예: 쿠팡 최근 3주 평균 13,639원 대비 약 20.1% 할인)",
   "checkedAt": "2026-12-13 12:44 KST",
   "checkedMethod": "확인 방법",
+  "verifiedBy": "혼살랩 가격 검증(피클)",
   "caution": "구매 전 확인할 점 (선택)",
   "url": "https://link.catchsell.co.kr/...",
   "badge": "20%대"
@@ -59,8 +62,22 @@ python3 -m http.server 8000
 - `tiers[].empty` 문구를 바꾸면 빈 구간 안내 문구가 바뀝니다.
 
 ## 표기 원칙
-
 - 숫자는 확인한 값만 씁니다. 확인 시각(날짜·시각·KST)을 함께 적습니다.
 - 건강기능식품·의료기기는 싣지 않습니다.
 - 제휴 판매처: 쿠팡 파트너스, 네이버 브랜드 커넥트, 토스쇼핑 쉐어링크 (그 외는 캐치셀 등 제휴 링크 경유 시 명시).
 - 카드의 구매 버튼에는 `rel="noopener sponsored"`가 붙어 있습니다.
+
+## 공개 (GitHub Pages)
+
+GitHub에서 빈 공개 저장소(`junseok7-cpu/honsal-lab`)를 만든 뒤:
+
+```bash
+bash ../handoffs/🌐-혼살랩-웹사이트-구축-및-팀-협업/deploy.sh
+# 또는
+git remote add origin https://github.com/junseok7-cpu/honsal-lab.git
+git push -u origin main
+```
+
+그다음 저장소 **Settings → Pages → Source: Deploy from a branch → main / (root) → Save**.
+1~2분 뒤 `https://junseok7-cpu.github.io/honsal-lab/` 에서 열립니다.
+
