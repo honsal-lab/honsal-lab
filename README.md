@@ -78,10 +78,10 @@ GitHub에서 빈 공개 저장소(`junseok7-cpu/honsal-lab`)를 만든 뒤:
 ```bash
 bash ../handoffs/🌐-혼살랩-웹사이트-구축-및-팀-협업/deploy.sh
 # 또는
-git remote add origin https://github.com/junseok7-cpu/honsal-lab.git
+git remote add origin https://github.com/honsal-lab/honsal-lab.git
 git push -u origin main
 ```
 
 그다음 저장소 **Settings → Pages → Source: Deploy from a branch → main / (root) → Save**.
-1~2분 뒤 `https://junseok7-cpu.github.io/honsal-lab/` 에서 열립니다.
+1~2분 뒤 `https://honsal-lab.github.io/honsal-lab/` 에서 열립니다.
 
