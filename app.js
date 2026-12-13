@@ -104,9 +104,11 @@
       ]));
     }
     row("배송", deal.shipping, deal.shipping && deal.shipping.indexOf("무료") === 0 ? "is-ok" : null);
+    row("구매 조건", deal.conditions);
+    row("상태", deal.stock);
     row("확인 시각", deal.checkedAt);
     row("확인 방법", deal.checkedMethod);
-    row("판매처", deal.seller);
+    row("검증", deal.verifiedBy);
     row("링크", deal.linkType);
 
     var cta = el("a", {
