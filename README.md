@@ -73,7 +73,7 @@ python3 -m http.server 8000
 
 ## 공개 (GitHub Pages)
 
-GitHub에서 빈 공개 저장소(`junseok7-cpu/honsal-lab`)를 만든 뒤:
+GitHub의 `honsal-lab` 조직에 빈 공개 저장소(`honsal-lab/honsal-lab`)를 만든 뒤:
 
 ```bash
 bash ../handoffs/🌐-혼살랩-웹사이트-구축-및-팀-협업/deploy.sh
