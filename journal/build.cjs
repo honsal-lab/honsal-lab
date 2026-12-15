@@ -91,3 +91,5 @@ save('404.html','<!doctype html><html lang="ko"><meta charset="utf-8"><title>혼
 save('_headers','/deals.json\n  Cache-Control: no-cache, must-revalidate\n/*\n  X-Content-Type-Options: nosniff\n')
 console.log('Pages',pages.length,'products',data.deals.length,'price series',items.length,'snapshots',snapshots.length,'ads',!!ads)
 
+
+require('./enhance.cjs')({base,out,save,esc,pages,guides,page,ad,data})
