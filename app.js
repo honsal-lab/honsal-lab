@@ -96,20 +96,27 @@
     if (!priceChildren.length && deal.priceText) priceChildren.push(el("span", { class: "price-now", text: deal.priceText }));
 
     var meta = el("dl", { class: "meta" });
-    function row(label, value, cls) {
+    var more = el("dl", { class: "meta" });
+    function row(label, value, cls, fold) {
       if (!value) return;
-      meta.appendChild(el("div", { class: "meta-row" }, [
+      (fold ? more : meta).appendChild(el("div", { class: "meta-row" }, [
         el("dt", { text: label }),
         el("dd", { class: cls || null, text: value })
       ]));
     }
     row("배송", deal.shipping, deal.shipping && deal.shipping.indexOf("무료") === 0 ? "is-ok" : null);
     row("구매 조건", deal.conditions);
-    row("상태", deal.stock);
     row("확인 시각", deal.checkedAt);
-    row("확인 방법", deal.checkedMethod);
-    row("검증", deal.verifiedBy);
-    row("링크", deal.linkType);
+    row("상태", deal.stock, null, true);
+    row("확인 방법", deal.checkedMethod, null, true);
+    row("검증", deal.verifiedBy, null, true);
+    row("링크", deal.linkType, null, true);
+    // 평소가 근거와 나머지 확인 내용은 접어 두고 누르면 펼친다 (내용은 그대로)
+    var proof = el("details", { class: "proof" }, [
+      el("summary", { text: "평소가 근거 · 확인 방법 보기" }),
+      deal.priceBasis ? el("p", { class: "price-basis", text: deal.priceBasis }) : null,
+      more
+    ]);
 
     var headline = el("div", { class: "card-lead-body" }, [
       el("h2", { text: deal.title }),
@@ -146,8 +153,8 @@
       top,
       lead,
       el("div", { class: "price-block" }, priceChildren),
-      deal.priceBasis ? el("p", { class: "price-basis", text: deal.priceBasis }) : null,
       meta,
+      proof,
       deal.caution ? el("p", { class: "caution", text: deal.caution }) : null,
       cta,
       el("p", { class: "card-foot", text: "제휴 링크입니다 · 가격은 판매처 사정에 따라 바뀔 수 있습니다" })
@@ -172,6 +179,13 @@
       el("span", { text: " 로 폴더를 연 뒤 접속해 주세요." })
     ]);
   }
+
+  var $search = document.getElementById("search");
+  var $searchNote = document.getElementById("searchNote");
+  $search.addEventListener("input", function () {
+    state.q = $search.value;
+    setActive(state.active, { silentHash: true });
+  });
 
   /* ── 탭 ──────────────────────────────── */
   function counts() {
@@ -206,9 +220,22 @@
     var tab = document.getElementById("tab-" + key);
     if (tab) $panel.setAttribute("aria-labelledby", tab.id);
 
-    var items = state.deals.filter(function (d) { return tierOf(d) === key; });
+    // 검색어가 있으면 구간과 상관없이 전체에서 찾는다 (할인율 높은 순 그대로)
+    var q = (state.q || "").trim().toLowerCase();
+    var items = state.deals.filter(function (d) {
+      if (!q) return tierOf(d) === key;
+      var text = [d.title, d.summary, d.seller, (d.options || []).join(" ")].join(" ").toLowerCase();
+      return q.split(/\s+/).every(function (w) { return text.indexOf(w) !== -1; });
+    });
+    document.body.classList.toggle("is-searching", !!q);
+    $searchNote.textContent = q ? "전체 구간에서 " + items.length + "건 찾음" : "";
     $deals.textContent = "";
-    if (!items.length) {
+    if (!items.length && q) {
+      $deals.appendChild(el("div", { class: "empty" }, [
+        el("h2", { text: "찾는 상품이 아직 없어요" }),
+        el("p", { text: "다른 낱말로 찾아보거나, 검색어를 지우고 할인율 구간별로 둘러보세요." })
+      ]));
+    } else if (!items.length) {
       $deals.appendChild(buildEmpty(tierInfo(key)));
     } else {
       items.forEach(function (d) { $deals.appendChild(buildCard(d)); });
@@ -225,6 +252,7 @@
 
   $tabs.forEach(function (btn, i) {
     btn.addEventListener("click", function () {
+      state.q = ""; $search.value = ""; // 탭을 누르면 검색을 끝내고 그 구간을 보여 준다
       setActive(btn.getAttribute("data-tier"));
     });
     btn.addEventListener("keydown", function (e) {
