@@ -4,7 +4,7 @@
   --surface: #ffffff;
   --ink: #1c1c1e;
   --ink-soft: #55565c;
-  --ink-mute: #8b8d95;
+  --ink-mute: #63656d;
   --line: #e6e6e2;
   --accent: #f4511e;
   --accent-deep: #d63c0c;
@@ -112,7 +112,7 @@ a { color: inherit; }
 .disclosure-sub {
   display: block;
   margin-top: 2px;
-  color: #a5897d;
+  color: #86665a;
   font-size: 12px;
 }
 
