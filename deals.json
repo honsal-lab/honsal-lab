@@ -64,25 +64,51 @@
   ],
   "external": [
     {
+      "source": "아카라이브 핫딜 채널",
+      "checkedAt": "2026.12.20 10:13",
+      "disclosure": "일반 판매처 링크로 혼살랩은 수수료를 받지 않습니다.",
+      "title": "폰타나 콰트로치즈 크림파스타소스 430g 2병 + 스파게티면 1kg 증정",
+      "seller": "오늘의집",
+      "price": 9900,
+      "shipping": "콰트로치즈 옵션 기준 · 무료배송(제주·도서산간 5,000원) · 12월 20일 종료 예정",
+      "url": "https://store.ohou.se/goods/2526413"
+    },
+    {
+      "source": "아카라이브 핫딜 채널",
+      "checkedAt": "2026.12.20 10:13",
+      "disclosure": "일반 판매처 링크로 혼살랩은 수수료를 받지 않습니다.",
+      "title": "나랑드사이다 제로 345ml 24입 · 3종 중 택1",
+      "seller": "롯데온",
+      "price": 12800,
+      "shipping": "무료배송 · 첫 구매 쿠폰 대상자 10,000원. 상품명은 12월 22일 순차 출고, 배송 안내는 1월 5일 이내 발송으로 달라 주문 전 확인이 필요합니다.",
+      "url": "https://www.lotteon.com/p/product/LO2646229849"
+    },
+    {
       "seller": "G마켓",
       "title": "구룡포 반건조 오징어 450g 5마리",
       "price": 13680,
       "shipping": "쿠폰 적용가 · 무료배송",
-      "url": "https://item.gmarket.co.kr/Item?goodscode=4848491534"
+      "url": "https://item.gmarket.co.kr/Item?goodscode=4848491534",
+      "source": "디시인사이드",
+      "checkedAt": "2026.12.20 09:37~09:41"
     },
     {
       "seller": "네이버",
       "title": "플리스 자켓",
       "price": 20000,
       "shipping": "배송비 3,000원",
-      "url": "https://mkt.shopping.naver.com/link/68b124f82a09e05049c8703f"
+      "url": "https://mkt.shopping.naver.com/link/68b124f82a09e05049c8703f",
+      "source": "디시인사이드",
+      "checkedAt": "2026.12.20 09:37~09:41"
     },
     {
       "seller": "네이버",
       "title": "무지 후드티",
       "price": 10000,
       "shipping": "배송비 3,000원 · 19,000원 이상 무료",
-      "url": "https://mkt.shopping.naver.com/link/6ae48764328cd82d6d9527bc"
+      "url": "https://mkt.shopping.naver.com/link/6ae48764328cd82d6d9527bc",
+      "source": "디시인사이드",
+      "checkedAt": "2026.12.20 09:37~09:41"
     }
   ]
 }
