@@ -93,3 +93,14 @@ console.log('Pages',pages.length,'products',data.deals.length,'price series',ite
 
 
 require('./enhance.cjs')({base,out,save,esc,pages,guides,page,ad,data})
+
+require('./home.cjs')({save,out,verify,data})
+// 가이드, 가격 기록, 계산기에서도 캠퍼스 게시판으로 이동할 수 있게 한다.
+for(const route of pages) {
+  if(route==='/')continue;
+  const file=route.slice(1)+'index.html';
+  const source=fs.readFileSync(out+file,'utf8');
+  save(file,source.replace('<a href="/">핫딜</a>', '<a href="/">가격 비교</a><a href="/contests/">공모전</a>')
+    .replace('<span aria-hidden="true">🔥</span>', '<img src="/home-logo.png" width="36" height="36" style="border-radius:11px" alt="">'));
+}
+require('./views.cjs')({save,out,data})

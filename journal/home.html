@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>혼살랩 | 자취 생활용품 가격 비교</title>
+<meta name="description" content="자취용품의 평소 평균가와 확인가를 비교하고, 배송비와 묶음 수량까지 따져보세요.">
+<meta property="og:title" content="혼살랩 | 자취 생활용품 가격 비교">
+<meta property="og:description" content="실제 상품 사진과 확인 날짜, 평소가 근거를 함께 보는 1인 가구 장보기 도우미">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#fffaf1">
+<link rel="canonical" href="https://honsal-lab.pages.dev/">
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="생활 가이드">
+<link rel="icon" href="/home-logo.png">
+<link rel="stylesheet" href="/home.css">
+<!--metadata-->
+<script defer src="/home.js"></script>
+</head>
+<body>
+<a class="skip" href="#products">가격 목록으로 이동</a>
+<header><div class="wrap top">
+<a class="logo" href="/"><img width="40" height="40" alt="" src="/home-logo.png">혼살랩</a>
+<nav aria-label="주요 메뉴"><a href="/" aria-current="page">가격 비교</a><a href="/contests/">공모전</a><a href="/blog/">생활 가이드</a><a href="/price/">가격 기록</a><a href="/calc/">단가 계산기</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="intro"><p class="eyebrow">혼자살기연구소</p>
+<h1>장보기 전,<br>평소보다 <em>얼마나 쌀까?</em></h1>
+<p>같은 상품의 평소 가격과 할인 가격을 비교해 보세요.</p>
+<div class="lookup" role="search">
+<svg viewBox="0 0 24 24" width="22" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+<input type="search" id="search" aria-label="상품 찾기" placeholder="생수, 세제, 키친타올 검색" autocomplete="off">
+<button id="find">검색</button></div></div>
+<img class="hero-art" src="/basket.svg" width="450" height="270" alt="">
+</section>
+<section id="products" aria-labelledby="listing">
+<div class="heading"><h2 id="listing">생활용품 가격표 <span id="count"></span></h2>
+<select id="sort" aria-label="상품 정렬"><option value="rate">할인율 높은 순</option><option value="save">절약액 큰 순</option><option value="price">가격 낮은 순</option><option value="date">최근 확인 순</option></select></div>
+<div id="filters" role="group" aria-label="할인율 구간"></div>
+<p class="notice" id="disclosure">제휴 링크로 구매하면 혼살랩이 수수료를 받을 수 있습니다.</p>
+<div id="results" role="status">가격 기록을 불러오는 중입니다.</div>
+<div id="deals"></div>
+</section>
+<section class="resources"><h2>장바구니에 담기 전에</h2>
+<div><a href="/calc/">묶음 상품 단가 비교하기 <span>↗</span></a><a href="/blog/delivery/">무료배송까지 3천 원, 더 담을까? <span>↗</span></a><a href="/blog/towel/">키친타월 가격 비교법 <span>↗</span></a></div></section>
+</main>
+<footer class="wrap"><b>혼살랩</b><a href="/about/">운영 원칙 · 문의</a><a href="/privacy/">개인정보처리방침</a><a href="/blog/">생활 가이드</a></footer>
+<template id="item">
+<article>
+<div class="photo"><img loading="lazy" alt=""><strong></strong></div>
+<div class="inner"><div class="by"><span></span><time></time></div><h3></h3>
+<p class="money"><b></b><s></s></p>
+<p class="saving"></p>
+<details><summary>배송 조건과 평소가 근거</summary><dl></dl></details>
+<a target="_blank" rel="sponsored noopener noreferrer" class="go">판매처에서 현재가 확인 <span>↗</span></a>
+</div></article></template>
+</body></html>

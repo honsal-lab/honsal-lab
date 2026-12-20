@@ -1,0 +1,21 @@
+#modes{display:flex;gap:4px;margin:14px 0}
+#modes button{border:1px solid #d3dfd9;border-radius:8px;padding:9px 16px;background:white;color:#153f32;cursor:pointer}
+#modes [aria-pressed=true]{background:#153f32;color:white}
+#stores{margin-top:42px}
+#others{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:16px}
+#others article{background:white;border:1px solid #dde5df;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+#others h3,#others p,.terms{margin:0}
+#others b{font-size:23px}
+#others p,.terms{color:#42574d;font-size:14px;line-height:1.6;padding-bottom:12px}
+#others a{margin-top:auto}
+#deals:has(article:only-child),body[data-mode=list] #deals,body[data-mode=list] #others{grid-template-columns:1fr}
+body[data-mode=compact] :is(#deals,#others){grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px}
+body[data-mode=compact] #deals .photo{height:56px;aspect-ratio:auto}
+body[data-mode=compact] #deals .photo img{display:none}
+body[data-mode=compact] #others article,body[data-mode=compact] #deals .inner{padding:12px}
+@media(min-width:720px){
+body:not([data-mode=compact]) #deals article:only-child,body[data-mode=list] #deals article{display:grid;grid-template-columns:35% 1fr;align-items:center}
+body[data-mode=list] #others article{display:grid;grid-template-columns:90px 2fr 1fr 2fr 140px;align-items:center}
+body[data-mode=list] #others a{margin:0}
+}
+body[data-mode=list] #deals .photo{max-height:200px}
