@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 22:01 KST",
+  "updatedAt": "2026-12-22 03:48 KST",
   "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "notice": "가격과 재고는 작성 시점 기준이며 판매처 사정에 따라 바뀔 수 있습니다.",
   "tiers": [
@@ -337,6 +337,78 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "구매 전 소비기한과 계정별 쿠폰 적용 여부를 확인하세요.",
       "badge": "20%대"
+    },
+    {
+      "id": "jeju-barley-5kg",
+      "title": "국내산 해풍맞은 제주도 찰보리쌀 5kg × 1개",
+      "image": "img/jeju-barley-5kg.jpg",
+      "options": [
+        "5kg 1봉"
+      ],
+      "summary": "1kg당 2,380원입니다.",
+      "price": 11900,
+      "normalPrice": 20985,
+      "discountPercent": 43.2,
+      "tier": "40up",
+      "seller": "쿠팡",
+      "linkType": "제휴 링크",
+      "shipping": "와우 회원 무료배송 기준입니다. 비회원은 배송비를 확인하세요.",
+      "conditions": "별도 쿠폰 없이 확인한 가격입니다.",
+      "stock": "판매 중",
+      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 20,985원 (2026년 12월 22일 기준)",
+      "checkedAt": "2026-12-22 03:48 KST",
+      "checkedMethod": "쿠팡 와우 계정 상품 화면과 https://www.lowchart.com/9212288931-28120687383 대조",
+      "caution": "5kg을 보관할 밀폐용기와 공간을 확인하세요. 가격과 쿠폰 혜택은 바뀔 수 있고 과거 쿠폰·배송 조건은 현재와 다를 수 있습니다.",
+      "url": "https://link.coupang.com/a/jFC4DQoh3c",
+      "badge": "핫딜"
+    },
+    {
+      "id": "tief-pot-22",
+      "title": "[와우쿠폰 적용가] 바겐슈타이거 티프 인덕션 스텐 양수냄비 22cm",
+      "image": "img/tief-pot-22.jpg",
+      "options": [
+        "22cm · 혼합색상 · 1개"
+      ],
+      "summary": "인덕션 사용이 가능한 스테인리스 양수냄비입니다.",
+      "price": 15900,
+      "normalPrice": 27141,
+      "discountPercent": 41.4,
+      "tier": "40up",
+      "seller": "쿠팡",
+      "linkType": "제휴 링크",
+      "shipping": "와우 회원 무료배송 기준입니다. 비회원은 배송비를 확인하세요.",
+      "conditions": "와우 회원 4,240원 쿠폰 적용가입니다. 쿠폰 대상과 잔여 기간을 확인하세요.",
+      "stock": "판매 중",
+      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 27,141원 (2026년 12월 22일 기준)",
+      "checkedAt": "2026-12-22 03:48 KST",
+      "checkedMethod": "쿠팡 와우 계정 상품 화면과 https://www.lowchart.com/8273258375-23845691979 대조",
+      "caution": "양쪽 손잡이까지 들어갈 수납공간을 확인하세요. 가격과 쿠폰 혜택은 바뀔 수 있고 과거 쿠폰·배송 조건은 현재와 다를 수 있습니다.",
+      "url": "https://link.coupang.com/a/jFC5AdHFjU",
+      "badge": "핫딜"
+    },
+    {
+      "id": "bibigo-popcorn-24",
+      "title": "[쿠폰 적용가] 비비고 단짠단짠 김 팝콘 80g × 24개",
+      "image": "img/bibigo-popcorn-24.jpg",
+      "options": [
+        "80g 24봉 · 총 1.92kg"
+      ],
+      "summary": "한 봉에 약 617원입니다. 24봉 묶음이므로 보관 공간과 소비기한을 확인하세요.",
+      "price": 14800,
+      "normalPrice": 28685,
+      "discountPercent": 48.4,
+      "tier": "40up",
+      "seller": "쿠팡",
+      "linkType": "제휴 링크",
+      "shipping": "와우 회원 무료배송 기준입니다. 비회원은 배송비를 확인하세요.",
+      "conditions": "4,980원 쿠폰 적용가입니다. 계정별 적용 여부를 확인하세요.",
+      "stock": "판매 중",
+      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 28,685원 (2026년 12월 22일 기준)",
+      "checkedAt": "2026-12-22 03:48 KST",
+      "checkedMethod": "쿠팡 와우 계정 상품 화면과 https://www.lowchart.com/9560689280-29237900935 대조",
+      "caution": "상품 상세에 표시된 소비기한은 2027년 6월 3일 또는 그 이후입니다. 가격과 쿠폰 혜택은 바뀔 수 있고 과거 쿠폰·배송 조건은 현재와 다를 수 있습니다.",
+      "url": "https://link.coupang.com/a/jFC58q1SDY",
+      "badge": "핫딜"
     }
   ],
   "external": []
