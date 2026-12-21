@@ -106,3 +106,4 @@ for(const route of pages) {
 require('./views.cjs')({save,out,data})
 
 require('./market.cjs')({save,out,data,pages})
+require('./collections.cjs')({out,save})
