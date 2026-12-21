@@ -55,3 +55,27 @@ else {
   window.addEventListener('hashchange',route)
   route()
 }
+// Temporary product link, separate from price comparisons.
+;(() => {
+  if (typeof document === 'undefined') return;
+  const until = Date.parse('2026-12-22T02:47:00+09:00');
+  const hero = document.querySelector('main .bar');
+  if (location.pathname !== '/' || !hero || Date.now() >= until) return;
+  const box = document.createElement('aside');
+  box.style.cssText = 'margin:16px 0;padding:16px 20px;background:#fff;border:1px solid #e5decd;border-radius:16px;line-height:1.6;word-break:keep-all';
+  const link = document.createElement('a');
+  link.href = 'https://link.coupang.com/a/jFtGgRSfue';
+  link.target = '_blank';
+  link.rel = 'sponsored noopener noreferrer';
+  link.style.cssText = 'font-weight:700;color:#17563e;text-decoration:underline';
+  link.textContent = 'FIREBAT F2 미니 PC · 16GB / 512GB 쿠팡에서 보기 ↗';
+  const notice = document.createElement('small');
+  notice.style.display = 'block';
+  notice.textContent = '쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
+  box.append(link, notice);
+  hero.before(box);
+  const expire = () => { if (Date.now() >= until) box.remove(); };
+  setTimeout(expire, until - Date.now() + 50);
+  window.addEventListener('pageshow', expire);
+  document.addEventListener('visibilitychange', expire);
+})();
