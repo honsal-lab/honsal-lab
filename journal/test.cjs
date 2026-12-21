@@ -61,3 +61,11 @@ for(const change of [{ownHistoryAvailable:true},{source:'list'},{average:120000}
   a.throws(()=>extOffer({...refOffer,comparison:{...refOffer.comparison,...change}}))
 console.log('Coupang fallback, appliance match and source labels OK')
 
+const across=pick.combinedMarket(pick)
+const offers=[...mixed,make(7,'other',9.999),make(8,'naver',10)]
+a.equal(across(offers,'all','','rate',1).total,4)
+a.equal(across(offers,'all','sample8','price',1).total,1)
+a.equal(across(offers,'hot','','rate',1).total,2)
+a.equal(across(examples,'all','','price',3).visible.length,1)
+a.equal(offers[0].store,'naver')
+console.log('Combined search, minimum discount, hot scope, pagination OK')

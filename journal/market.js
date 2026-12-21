@@ -79,3 +79,57 @@ else {
   window.addEventListener('pageshow', expire);
   document.addEventListener('visibilitychange', expire);
 })();
+
+// Use the existing renderer and its original card nodes for combined search.
+function combinedMarket(select) {
+  const cache = new WeakMap()
+  return (rows, store, ...args) => {
+    if (store !== 'all') return select(rows, store, ...args)
+    if (!cache.has(rows)) cache.set(rows, rows.filter(x => x.rate >= 10)
+      .map(x => ({...x, store:'all'})))
+    return select(cache.get(rows), 'all', ...args)
+  }
+}
+if (typeof module !== 'undefined') module.exports.combinedMarket = combinedMarket
+else {
+  const byId = id => document.getElementById(id)
+  const field = byId('search'), title = byId('title'), rule = byId('rule')
+  const label = document.createElement('label'), all = document.createElement('input')
+  all.type = 'checkbox'
+  all.autocomplete = 'off'
+  label.className = 'all-markets'
+  label.append(all, '전체 판매처에서 보기')
+  document.querySelector('main .bar').after(label)
+  byId('count').setAttribute('role','status')
+  const pickMarket = combinedMarket(selectPage)
+  let pending, original
+  selectPage = (rows,store,...args) => {
+    clearTimeout(pending)
+    // The original route sets the heading before rendering a new store.
+    if (all.checked && title.textContent !== '전체 상품') {
+      all.checked = false
+      original = null
+      switchScope()
+    }
+    return pickMarket(rows,all.checked ? 'all' : store,...args)
+  }
+  function switchScope() {
+    if (all.checked) {
+      original = [title.textContent, rule.textContent, document.title]
+      title.textContent = '전체 상품'
+      rule.textContent = '최근 3주 평균보다 10% 이상 저렴한 상품'
+      document.title = '전체 상품 | 혼살랩'
+    } else if (original) {
+      ;[title.textContent, rule.textContent, document.title] = original
+      original = null
+    }
+    field.setAttribute('aria-label', all.checked ? '전체 판매처 검색' : '현재 목록 검색')
+  }
+  all.onchange = () => { switchScope(); byId('sort').onchange() }
+  const refresh = field.oninput
+  field.oninput = e => {
+    clearTimeout(pending)
+    if (!e.isComposing) pending = setTimeout(refresh, 150)
+  }
+  field.addEventListener('compositionend', () => field.oninput({isComposing:false}))
+}

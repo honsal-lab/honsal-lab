@@ -50,3 +50,5 @@ body[data-mode=list] .inner{padding:12px}
 .money b{font-size:21px}
 .go{font-size:14px}
 }
+.all-markets{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:8px;font-size:15px;font-weight:700;cursor:pointer}
+.all-markets input{width:18px;height:18px;margin:0;accent-color:var(--red)}
