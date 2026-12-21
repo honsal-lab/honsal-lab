@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 18:09 KST",
+  "updatedAt": "2026-12-21 16:34 KST",
   "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "notice": "가격과 재고는 작성 시점 기준이며 판매처 사정에 따라 바뀔 수 있습니다.",
   "tiers": [
@@ -84,6 +84,52 @@
       "caution": "쿠폰 적용 여부와 회원 조건에 따라 결제 금액이 달라질 수 있습니다.",
       "url": "https://link.coupang.com/a/jCkRIhXxMi",
       "badge": "20%대"
+    },
+    {
+      "id": "3m-bubble-28x2",
+      "title": "스카치브라이트 3M 버블버블 일회용 롤 수세미",
+      "options": [
+        "28개입 × 2개"
+      ],
+      "summary": "총 56장으로 장당 약 221원입니다.",
+      "price": 12360,
+      "normalPrice": 14211,
+      "discountPercent": 13,
+      "tier": "10",
+      "seller": "쿠팡",
+      "linkType": "제휴 링크",
+      "url": "https://link.coupang.com/a/jyWtVcQSxo",
+      "shipping": "와우회원 무료배송. 일반 로켓배송은 19,800원 이상 무료입니다.",
+      "conditions": "1,500원 쿠폰과 무료배송이 모두 적용될 때의 가격입니다. 결제 전 최종 금액을 확인하세요.",
+      "stock": "판매 중",
+      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 14,211원. 과거 쿠폰·배송 조건은 다를 수 있습니다.",
+      "checkedAt": "2026-12-21 16:34 KST",
+      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
+      "caution": "1롤만 필요하다면 2롤 묶음이 부담될 수 있습니다.",
+      "badge": "10%대"
+    },
+    {
+      "id": "vaseline-repair-190",
+      "title": "바세린 프로더마 모이스처라이징 리페어 크림",
+      "options": [
+        "190g × 1개"
+      ],
+      "summary": "100g당 4,900원입니다.",
+      "price": 9310,
+      "normalPrice": 11050,
+      "discountPercent": 15.7,
+      "tier": "10",
+      "seller": "쿠팡",
+      "linkType": "제휴 링크",
+      "url": "https://link.coupang.com/a/jyWsMHhoL6",
+      "shipping": "와우회원 무료배송. 일반 로켓배송은 19,800원 이상 무료입니다.",
+      "conditions": "2,950원 쿠폰과 무료배송이 모두 적용될 때의 가격입니다. 결제 전 최종 금액을 확인하세요.",
+      "stock": "판매 중",
+      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 11,050원. 과거 쿠폰·배송 조건은 다를 수 있습니다.",
+      "checkedAt": "2026-12-21 16:34 KST",
+      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
+      "caution": "360g 대용량과 가격이 다르니 190g 옵션을 확인하세요.",
+      "badge": "10%대"
     }
   ],
   "external": [
