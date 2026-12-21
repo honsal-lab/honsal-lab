@@ -15,3 +15,23 @@ module.exports=({save,out,data})=>{
    .replace('<div id="filters"','<div id="modes" role="group" aria-label="상품 보기"><button data-mode="grid" aria-pressed="true">카드</button><button data-mode="list">목록</button><button data-mode="compact">간단히</button></div><div id="filters"')
    .replace('<section class="resources">',more+'<section class="resources">'))
 }
+
+// All storefronts use the same delivered-price threshold, before rounding.
+function meetsPriceRule({normalPrice:avg,price,priceBasis}){
+ return [avg,price].every(n=>Number.isSafeInteger(n)&&n>0&&n<1e10)
+   && typeof priceBasis==='string' && /(?:3\s*주|21\s*일)/.test(priceBasis)
+   && !/미확인|불명|미검증|추정/.test(priceBasis)
+   && (avg-price)*100>=avg*10
+}
+const renderStores=module.exports
+module.exports=function renderVerifiedStores(ctx){
+ const {deals,external}=ctx.data
+ if(![...deals,...external].every(meetsPriceRule))throw Error('판매처별 3주 평균과 배송 포함 10% 할인 기준을 확인하세요.')
+ const rows=external.map(row=>{
+   const {price,normalPrice:avg}=row
+   const pct=Math.floor((avg-price)*1000/avg)/10
+   return {...row,shipping:'최근 3주 평균 '+avg.toLocaleString('ko-KR')+'원 대비 '+pct+'% 할인 · 배송비 포함 기준. '+row.shipping}
+ }).sort((a,b)=>a.price/a.normalPrice-b.price/b.normalPrice)
+ return renderStores({...ctx,data:{...ctx.data,external:rows}})
+}
+module.exports.meetsPriceRule=meetsPriceRule

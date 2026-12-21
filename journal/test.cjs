@@ -23,3 +23,13 @@ for(const d of require('../deals.json').deals)if(d.image)a(fs.existsSync(root+'/
 const items=JSON.parse(fs.readFileSync(root+'/price/index.html','utf8').match(/id="series">(.+?)<\/script>/)[1])
 a.equal(items[0].points[1][1]-items[0].points[0][1],7660)
 console.log('Internal links, prices, ad gate and product assets OK')
+
+const qualifies=require('./views.cjs').meetsPriceRule
+const sample={normalPrice:100000,price:90000,priceBasis:'동일 옵션 최근 3주 평균'}
+a(qualifies(sample))
+for(const change of [{price:90001},{price:0},{priceBasis:'3주 미확인'},{priceBasis:''},{normalPrice:null},{normalPrice:'100000'}])a(!qualifies({...sample,...change}))
+const storefront=JSON.parse(fs.readFileSync(root+'/deals.json'))
+a([...storefront.deals,...storefront.external].every(qualifies))
+const home=fs.readFileSync(root+'/index.html','utf8')
+for(const x of storefront.external)a(home.includes('최근 3주 평균 '+x.normalPrice.toLocaleString('ko-KR')+'원 대비 '))
+console.log('All-store discount and evidence checks OK')

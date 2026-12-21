@@ -132,34 +132,5 @@
       "badge": "10%대"
     }
   ],
-  "external": [
-    {
-      "source": "아카라이브 핫딜 채널",
-      "checkedAt": "2026.12.21 15:23",
-      "disclosure": "일반 판매처 링크로 혼살랩은 수수료를 받지 않습니다.",
-      "title": "나랑드사이다 제로 345ml 24입 · 3종 중 택1",
-      "seller": "롯데온",
-      "price": 12800,
-      "shipping": "판매가 12,800원 · 무료배송 · 첫 구매 혜택 대상자는 10,000원 · 2027년 1월 6일 이내 발송 예정. 주문 전 발송일과 혜택 적용 여부를 확인해 주세요.",
-      "url": "https://www.lotteon.com/p/product/LO2646229849"
-    },
-    {
-      "seller": "네이버",
-      "title": "플리스 자켓",
-      "price": 20000,
-      "shipping": "배송비 3,000원",
-      "url": "https://mkt.shopping.naver.com/link/68b124f82a09e05049c8703f",
-      "source": "디시인사이드",
-      "checkedAt": "2026.12.20 09:37~09:41"
-    },
-    {
-      "seller": "네이버",
-      "title": "무지 후드티",
-      "price": 10000,
-      "shipping": "배송비 3,000원 · 19,000원 이상 무료",
-      "url": "https://mkt.shopping.naver.com/link/6ae48764328cd82d6d9527bc",
-      "source": "디시인사이드",
-      "checkedAt": "2026.12.20 09:37~09:41"
-    }
-  ]
+  "external": []
 }
