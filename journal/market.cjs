@@ -60,3 +60,22 @@ module.exports=({save,out,data,pages})=>{
     .replace('<body>','<body data-mode="list">')
   save('index.html',home)
 }
+
+function externalOffer(x){
+  const ref=x.comparison
+  if(!ref){
+    if(/쿠팡|로우차트|coupang|lowchart/i.test(x.priceBasis))throw Error('쿠팡 비교 근거 누락')
+    return x
+  }
+  if(ref.source!=='coupang'||ref.ownHistoryAvailable!==false||
+     !/^\d+-\d+$/.test(String(ref.itemId))||ref.average!==x.normalPrice||
+     typeof ref.sellerSpec!=='string'||!ref.sellerSpec.trim()||ref.sellerSpec!==ref.coupangSpec||
+     !/쿠팡/.test(x.priceBasis)||!require('./views.cjs').meetsPriceRule(x))
+    throw Error('쿠팡 비교 근거 또는 동일 규격·수량 확인 필요')
+  return {...x,conditions:['쿠팡 최근 3주 평균 '+won(ref.average)+' 대비 가격입니다. 이 판매처의 자체 가격 이력은 확인되지 않았습니다.',x.conditions].filter(Boolean).join(' '),
+    priceBasis:x.priceBasis+' · '+ref.sellerSpec+' · 로우차트 '+ref.itemId}
+}
+const renderMarket=module.exports
+module.exports=ctx=>renderMarket({...ctx,data:{...ctx.data,external:ctx.data.external.map(externalOffer)}})
+module.exports.externalOffer=externalOffer
+

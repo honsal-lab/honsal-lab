@@ -49,3 +49,15 @@ a(!/생활 가이드|가격 기록|단가 계산기|views\.js|home\.js/.test(hom
 a(home.includes('market.js?v='))
 a.equal((home.split('<template')[0].match(/<article data-store=/g)||[]).length,Math.min(10,[...storefront.deals,...storefront.external].filter(x=>(!x.stock||x.stock==='판매 중')&&(x.normalPrice-x.price)*100>=40*x.normalPrice).length))
 console.log('Market navigation, search, thresholds and 10/10/1 pagination OK')
+
+const extOffer=require('./market.cjs').externalOffer
+const refOffer={...sample,priceBasis:'쿠팡 동일 옵션 최근 3주 평균',seller:'네이버',comparison:{source:'coupang',ownHistoryAvailable:false,itemId:'123-456',average:100000,sellerSpec:'AB-12 2L 1대',coupangSpec:'AB-12 2L 1대'}}
+a.equal(extOffer(sample),sample)
+a(extOffer(refOffer).conditions.includes('쿠팡 최근 3주 평균 100,000원'))
+a.equal(extOffer(refOffer).seller,'네이버')
+a.throws(()=>extOffer({...refOffer,comparison:null}))
+a.throws(()=>extOffer({...refOffer,price:90001}))
+for(const change of [{ownHistoryAvailable:true},{source:'list'},{average:120000},{itemId:''},{coupangSpec:'AB-13 2L 1대'}])
+  a.throws(()=>extOffer({...refOffer,comparison:{...refOffer.comparison,...change}}))
+console.log('Coupang fallback, appliance match and source labels OK')
+
