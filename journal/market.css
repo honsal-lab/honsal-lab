@@ -1,0 +1,52 @@
+header nav a[aria-current]{box-shadow:inset 0 -3px var(--red)}
+.bar{display:flex;align-items:center;gap:24px;background:#fff0d9;padding:0 4%;border-radius:20px;min-height:148px;overflow:hidden}
+.bar h1{font-size:36px;margin:0 0 7px;letter-spacing:-.07em}
+.bar p,.terms,.basis{margin:0;font-size:14px;line-height:1.55}
+.bar .lookup{flex:1;max-width:410px;margin-left:auto;min-width:0}
+.bar img{width:19%;height:145px;object-fit:contain}
+#switch,#controls,#pager{display:flex;align-items:center;gap:10px}
+#switch{padding:4px;background:#edf1eb;border-radius:10px;gap:0}
+#switch button,#pager button{padding:9px 15px;border:0;border-radius:7px;background:transparent;font-weight:700;font-size:14px}
+#switch button[aria-pressed=true],#pager button{background:var(--ink);color:white}
+#pager{justify-content:center;margin-top:24px;gap:22px}
+#pager[hidden]{display:none}
+#pager button:disabled{opacity:.4;cursor:default}
+#products{padding:28px 0 44px}
+#results:not(:empty){padding:60px 10px;text-align:center;background:#f2f5ef;border-radius:16px;margin-top:18px}
+.terms{color:#52645b;font-size:13px}
+.description h3{margin:8px 0}
+.basis{color:var(--red);font-weight:600}
+.quote{display:grid;gap:7px;align-content:end;margin-top:auto}
+.description details{margin-top:10px}
+.photo:not(:has(img)){min-height:74px}
+body[data-mode=list] #deals{grid-template-columns:1fr;gap:13px}
+body[data-mode=list] article{display:grid;grid-template-columns:18% minmax(0,1fr)}
+body[data-mode=list] .photo{display:grid;align-items:center;padding:8px}
+body[data-mode=list] .photo img{height:154px}
+body[data-mode=list] .inner{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:5%;align-items:center;padding:18px 26px}
+body[data-mode=list] .quote{margin:0}
+body[data-mode=list] .by{justify-content:start;gap:14px}
+@media(max-width:850px){
+.bar img{display:none}
+body[data-mode=list] .inner{grid-template-columns:1fr;gap:7px;padding:14px}
+body[data-mode=list] article{grid-template-columns:26% minmax(0,1fr)}
+body[data-mode=list] .photo img{height:110px}
+body[data-mode=list] .photo strong{left:5px;top:8px;font-size:12px;padding:6px}
+}
+@media(max-width:680px){
+.bar{display:block;position:relative;padding:18px}
+.bar h1{font-size:27px}
+.bar img{display:block;position:absolute;top:0;right:0;width:27%;height:81px}
+.bar p{font-size:12px;max-width:73%}
+.bar .lookup{max-width:none;margin:14px 0 0}
+.heading{flex-wrap:wrap;gap:8px}
+#controls{width:100%;justify-content:space-between;gap:2px}
+#switch button{padding:9px;font-size:13px}
+#sort{max-width:50%}
+body[data-mode=list] .by{gap:4px}
+body[data-mode=list] .inner{padding:12px}
+.description h3{font-size:17px}
+.basis,.terms,.by{font-size:12px}
+.money b{font-size:21px}
+.go{font-size:14px}
+}

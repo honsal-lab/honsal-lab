@@ -104,3 +104,5 @@ for(const route of pages) {
     .replace('<span aria-hidden="true">🔥</span>', '<img src="/home-logo.png" width="36" height="36" style="border-radius:11px" alt="">'));
 }
 require('./views.cjs')({save,out,data})
+
+require('./market.cjs')({save,out,data,pages})
