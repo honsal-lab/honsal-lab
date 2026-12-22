@@ -52,3 +52,4 @@ body[data-mode=list] .inner{padding:12px}
 }
 .all-markets{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:8px;font-size:15px;font-weight:700;cursor:pointer}
 .all-markets input{width:18px;height:18px;margin:0;accent-color:var(--red)}
+.stale{margin:0;padding:6px 9px;border-radius:7px;background:#fff0d9;color:#7a3d0c;font-size:13px;font-weight:700;line-height:1.45;word-break:keep-all}

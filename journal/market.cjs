@@ -48,7 +48,7 @@ module.exports=({save,out,data,pages})=>{
   }
   const home=header(read('index.html'),'/')
     .replace(/<link rel="stylesheet" href="\/views.css">.*?<\/script>/,'')
-    .replace(/<script defer src="\/home.js[^"]*"><\/script>/,'<link rel="stylesheet" href="'+asset('market.css')+'"><script defer src="'+asset('market.js')+'"></script>')
+    .replace(/<script defer src="\/home.js[^"]*"><\/script>/,'<link rel="stylesheet" href="'+asset('market.css')+'"><script defer src="'+asset('stale.js')+'"></script><script defer src="'+asset('market.js')+'"></script>')
     .replace(/<section class="hero">[\s\S]*?<\/section>/,
       '<section class="bar"><div><h1 id="title">핫딜</h1><p id="rule">최근 3주 평균보다 40% 이상 저렴한 상품</p></div><div class="lookup" role="search"><input id="search" type="search" placeholder="상품명 또는 판매처 검색" aria-label="현재 목록 검색"><button id="find">검색</button></div><img src="/basket.svg" alt=""></section>')
     .replace(/<div class="heading">[\s\S]*?(<select id="sort"[\s\S]*?<\/select>)[\s\S]*?<\/main>/,

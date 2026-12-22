@@ -13,13 +13,14 @@ module.exports=({out,save})=>{
  const lists=groups.map(g=>cards.filter(c=>new RegExp(g[5]).test(c.match(/<h3>(.*?)<\/h3>/)?.[1]||'')))
  const menu=active=>'<nav class="shelves" aria-label="용도별로 찾기">'+groups.map(([slug,name],i)=>'<a href="/pick/'+slug+'/"'+(slug===active?' aria-current="page"':'')+'>'+name+' <small>'+lists[i].length+'</small></a>').join('')+'</nav>'
  const style='<style>.shelves{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 20px}.shelves a,.how{font-size:14px;font-weight:700;display:inline-block;color:#214b40;background:#e6efe7;padding:10px 14px;border-radius:9px;text-decoration:none}.shelves a:hover,.shelves a[aria-current]{background:#164839;color:white}.shelves small{margin-left:3px}.collection h1{font-size:clamp(26px,5vw,40px);letter-spacing:-.06em;margin:24px 0 10px}.collection .lead{max-width:44em;line-height:1.7;word-break:keep-all}.how{background:#fff0da;margin-bottom:12px}.collection #deals{display:grid}.collection h2{font-size:21px;margin:18px 0}.shelves a:focus-visible{outline:3px solid #b95423}</style>'
+ const stale=home.match(/<script defer src="\/stale\.js[^>]*><\/script>/)[0]
  const withStyle=s=>s.replace('</head>',style+'</head>')
  save('index.html',withStyle(home.replace('<section id="products"',menu('')+'<section id="products"')))
  groups.forEach(([slug,name,title,lead,section,match,guide,advice],i)=>{
    const url='/pick/'+slug+'/'
    let top=home.slice(0,home.indexOf('<main')).replace(/<script[\s\S]*?<\/script>/g,'').replace(/<title>.*?<\/title>/,'<title>'+name+' | 혼살랩</title>').replace(/<meta (?:name="description"|property="og:[^"]+")[^>]*>/g,'').replace('https://honsal-lab.pages.dev/"','https://honsal-lab.pages.dev'+url+'"').replaceAll(' aria-current="page"','')
    const notice=home.match(/<p class="notice">.*?<\/p>/)[0]
-   save('pick/'+slug+'/index.html',withStyle(top)+'<main class="wrap collection">'+menu(slug)+'<h1>'+esc(title)+'</h1><p class="lead">'+esc(lead)+'</p><a class="how" href="/blog/'+guide+'/">'+advice+' →</a><section id="products"><h2>'+section+' · '+lists[i].length+'개</h2>'+notice+'<div id="deals">'+(lists[i].join('')||'조건에 맞는 상품을 확인 중입니다.')+'</div></section></main>'+home.slice(home.indexOf('<footer')))
+   save('pick/'+slug+'/index.html',withStyle(top).replace('</head>',stale+'</head>')+'<main class="wrap collection">'+menu(slug)+'<h1>'+esc(title)+'</h1><p class="lead">'+esc(lead)+'</p><a class="how" href="/blog/'+guide+'/">'+advice+' →</a><section id="products"><h2>'+section+' · '+lists[i].length+'개</h2>'+notice+'<div id="deals">'+(lists[i].join('')||'조건에 맞는 상품을 확인 중입니다.')+'</div></section></main>'+home.slice(home.indexOf('<footer')))
    const file='blog/'+guide+'/index.html'
    save(file,read(file).replace('</main>','<div class="pick"><a href="'+url+'">'+name+' 상품 비교 →</a></div></main>'))
  })

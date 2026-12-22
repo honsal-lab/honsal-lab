@@ -69,3 +69,8 @@ a.equal(across(offers,'hot','','rate',1).total,2)
 a.equal(across(examples,'all','','price',3).visible.length,1)
 a.equal(offers[0].store,'naver')
 console.log('Combined search, minimum discount, hot scope, pagination OK')
+
+const stale=require('./stale.js'),noon=Date.parse('2026-12-22T12:00:00+09:00')
+for(const [t,want] of [['2026-12-21 12:01 KST',false],['2026-12-21 12:00 KST',true],['2026.12.22 11:00',false],['',true],['어제',true]])a.equal(stale(t,noon),want,t)
+for(const f of ['index.html',...fs.readdirSync(root+'/pick').map(x=>'pick/'+x+'/index.html')])a.equal((fs.readFileSync(root+'/'+f,'utf8').match(/src="\/stale\.js\?v=/g)||[]).length,1,f)
+console.log('Stale price notice on home and collections OK')
