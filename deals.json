@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 03:12 KST",
+  "updatedAt": "2026-12-27 04:13 KST",
   "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "notice": "가격과 재고는 작성 시점 기준이며 판매처 사정에 따라 바뀔 수 있습니다.",
   "tiers": [
@@ -583,20 +583,20 @@
       ],
       "summary": "1kg당 2,380원입니다.",
       "price": 11900,
-      "normalPrice": 19976,
-      "discountPercent": 40.4,
-      "tier": "40up",
+      "normalPrice": 18966,
+      "discountPercent": 37.26,
+      "tier": "30",
       "seller": "쿠팡",
       "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "2026년 12월 26일 13시 11분 별도 쿠폰 없이 확인한 11,900원은 평균보다 약 40.4% 낮습니다.",
+      "shipping": "확인한 로그인 계정 기준 무료배송.",
+      "conditions": "2026년 12월 27일 04시 13분 별도 쿠폰 없이 확인한 11,900원은 평균보다 약 37.26% 낮습니다.",
       "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 19,976원(2026년 12월 24일 기준).",
-      "checkedAt": "2026-12-26 13:11 KST",
+      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 18,966원(2026년 12월 26일 기준).",
+      "checkedAt": "2026-12-27 04:13 KST",
       "checkedMethod": "쿠팡 와우 계정 상품 화면과 https://www.lowchart.com/9212288931-28120687383 대조",
       "caution": "5kg을 보관할 밀폐용기와 공간을 확인하세요. 가격과 쿠폰 혜택은 바뀔 수 있고 과거 쿠폰·배송 조건은 현재와 다를 수 있습니다.",
       "url": "https://link.coupang.com/a/jFC4DQoh3c",
-      "badge": "핫딜"
+      "badge": "30%대"
     },
     {
       "id": "bibigo-popcorn-24",
