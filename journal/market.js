@@ -1,8 +1,10 @@
 'use strict'
+// 할인율 구간. 40% 이상은 hot 하나로 보고, 나머지는 반올림하지 않은 할인율로 나눈다.
+const RATES={hot:[40,Infinity],30:[30,40],20:[20,30],10:[10,20]}
 function selectPage(rows,store,query,sort,page){
   const clean=s=>s.toLowerCase().replace(/키친타월/g,'키친타올').replace(/\s+/g,'')
   const words=query.trim().split(/\s+/).map(clean)
-  const items=rows.filter(r=>(store==='hot'?r.rate>=40:r.store===store)&&words.every(w=>r.text.includes(w)))
+  const items=rows.filter(r=>(RATES[store]?r.rate>=RATES[store][0]&&r.rate<RATES[store][1]:r.store===store)&&words.every(w=>r.text.includes(w)))
     .sort((a,b)=>sort==='price'?a.price-b.price:sort==='date'?b.time.localeCompare(a.time):b[sort]-a[sort])
   const pages=Math.max(1,Math.ceil(items.length/10))
   page=Math.min(pages,Math.max(1,page))
@@ -11,7 +13,7 @@ function selectPage(rows,store,query,sort,page){
 if(typeof module!=='undefined')module.exports=selectPage
 else {
   const $=id=>document.getElementById(id)
-  const names=new Map([['hot','핫딜'],['coupang','쿠팡'],['naver','네이버'],['other','기타 판매처']])
+  const names=new Map([['hot','핫딜'],['coupang','쿠팡'],['naver','네이버'],['other','기타 판매처'],['30','30%대 할인'],['20','20%대 할인'],['10','10%대 할인']])
   const rows=[...$('deals').children,...$('rest').content.children].map(el=>{
     const {price,store,save,rate,time}=el.dataset
     return {el,price:+price,store,save:+save,rate:+rate,time:time.replace(/\./g,'-'),text:el.textContent.toLowerCase().replace(/키친타월/g,'키친타올').replace(/\s+/g,'')}
@@ -22,11 +24,17 @@ else {
     page=r.page
     $('count').textContent=r.total+'개'
     $('deals').replaceChildren(...r.visible.map(x=>x.el))
-    $('results').textContent=r.total?'':$('search').value.trim()?'검색 결과가 없습니다.':store==='hot'?'현재 40% 이상 할인 상품이 없습니다. 판매처별 탭에서 다른 할인을 확인하세요.':'현재 할인 기준을 충족한 상품이 없습니다.'
+    $('results').textContent=r.total?'':$('search').value.trim()?'검색 결과가 없습니다.':RATES[store]?'현재 '+(store==='hot'?'40% 이상':store+'%대')+' 할인 상품이 없습니다. 다른 할인율을 눌러 보세요.':'현재 할인 기준을 충족한 상품이 없습니다.'
     $('pager').hidden=r.pages<=1
     $('position').textContent=page+' / '+r.pages
     $('prev').disabled=page===1
     $('next').disabled=page===r.pages
+  }
+  function markRate(key){
+    for(const a of document.querySelectorAll('#rates a')){
+      if(a.hash.slice(1)===key)a.setAttribute('aria-current','true')
+      else a.removeAttribute('aria-current')
+    }
   }
   function route(){
     const key=location.hash.slice(1)
@@ -36,9 +44,10 @@ else {
       if(a.pathname==='/'&&(a.hash.slice(1)||'hot')===store)a.setAttribute('aria-current','page')
       else a.removeAttribute('aria-current')
     }
+    markRate(store)
     $('title').textContent=names.get(store)
     document.title=names.get(store)+' | 혼살랩'
-    $('rule').textContent='최근 3주 평균보다 '+(store==='hot'?40:10)+'% 이상 저렴한 상품'
+    $('rule').textContent='최근 3주 평균보다 '+(RATES[store]&&store!=='hot'?RATES[store].join('% 이상 ')+'% 미만':(store==='hot'?40:10)+'% 이상')+' 저렴한 상품'
     $('search').value=''
     render()
   }
@@ -52,6 +61,8 @@ else {
   $('sort').onchange=$('search').oninput=()=>render()
   $('find').onclick=()=>move(1)
   $('search').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)move(1)}
+  // 전체 보기를 켠 채 같은 구간을 다시 눌러도 그 구간으로 돌아온다
+  for(const a of document.querySelectorAll('#rates a'))a.onclick=()=>setTimeout(route)
   window.addEventListener('hashchange',route)
   route()
 }
@@ -125,7 +136,12 @@ else {
     }
     field.setAttribute('aria-label', all.checked ? '전체 판매처 검색' : '현재 목록 검색')
   }
-  all.onchange = () => { switchScope(); byId('sort').onchange() }
+  all.onchange = () => {
+    switchScope()
+    if (all.checked) for (const a of document.querySelectorAll('#rates a')) a.removeAttribute('aria-current')
+    else byId('rates').querySelector('a[href="/#' + (location.hash.slice(1) || 'hot') + '"]')?.setAttribute('aria-current','true')
+    byId('sort').onchange()
+  }
   const refresh = field.oninput
   field.oninput = e => {
     clearTimeout(pending)

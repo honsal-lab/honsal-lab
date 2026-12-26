@@ -40,6 +40,9 @@ module.exports=({save,out,data,pages})=>{
     .sort(([a],[b])=>a.price/a.normalPrice-b.price/b.normalPrice)
   const cards=rows.map(([x,s])=>row(x,s))
   const n=Math.min(10,rows.filter(([x])=>100*(x.normalPrice-x.price)>=40*x.normalPrice).length)
+  const rates=rows.map(([x])=>100*(x.normalPrice-x.price)/x.normalPrice)
+  const bands=[['hot','40% 이상',40,Infinity],['30','30%대',30,40],['20','20%대',20,30],['10','10%대',10,20]]
+    .map(([key,name,min,max],i)=>'<a href="/#'+key+'"'+(i?'':' aria-current="true"')+'>'+name+' <small>'+rates.filter(r=>r>=min&&r<max).length+'개</small></a>').join('')
   const file=f=>fs.readFileSync('journal/'+f,'utf8')
   const asset=name=>{
     const source=file(name)
@@ -52,7 +55,7 @@ module.exports=({save,out,data,pages})=>{
     .replace(/<section class="hero">[\s\S]*?<\/section>/,
       '<section class="bar"><div><h1 id="title">핫딜</h1><p id="rule">최근 3주 평균보다 40% 이상 저렴한 상품</p></div><div class="lookup" role="search"><input id="search" type="search" placeholder="상품명 또는 판매처 검색" aria-label="현재 목록 검색"><button id="find">검색</button></div><img src="/basket.svg" alt=""></section>')
     .replace(/<div class="heading">[\s\S]*?(<select id="sort"[\s\S]*?<\/select>)[\s\S]*?<\/main>/,
-      '<div class="heading"><h2 id="listing">상품 <span id="count">'+n+'개</span></h2><div id="controls">$1<div id="switch"><button data-mode="list" aria-pressed="true">가로 목록</button><button data-mode="grid" aria-pressed="false">카드</button></div></div></div>'+
+      '<nav id="rates" aria-label="할인율별로 보기">'+bands+'</nav><div class="heading"><h2 id="listing">상품 <span id="count">'+n+'개</span></h2><div id="controls">$1<div id="switch"><button data-mode="list" aria-pressed="true">가로 목록</button><button data-mode="grid" aria-pressed="false">카드</button></div></div></div>'+
       '<p class="notice">'+esc(data.disclosure)+' 가격과 배송 조건은 판매처에서 다시 확인하세요.</p>'+
       '<div id="results" role="status"></div><div id="deals">'+cards.slice(0,n).join('')+'</div><template id="rest">'+cards.slice(n).join('')+'</template>'+
       '<div id="pager" aria-label="페이지 이동"><button id="prev">이전</button><span id="position"></span><button id="next">다음</button></div></section></main>')

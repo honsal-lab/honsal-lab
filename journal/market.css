@@ -53,3 +53,10 @@ body[data-mode=list] .inner{padding:12px}
 .all-markets{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:8px;font-size:15px;font-weight:700;cursor:pointer}
 .all-markets input{width:18px;height:18px;margin:0;accent-color:var(--red)}
 .stale{margin:0;padding:6px 9px;border-radius:7px;background:#fff0d9;color:#7a3d0c;font-size:13px;font-weight:700;line-height:1.45;word-break:keep-all}
+#rates{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:24px}
+#rates a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:54px;border:1px solid #cfdacf;border-radius:12px;background:#fff;color:var(--ink);font-size:17px;font-weight:700;text-decoration:none;white-space:nowrap}
+#rates a:hover{background:#f2f5ef}
+#rates a[aria-current]{background:var(--red);border-color:var(--red);color:#fff}
+#rates a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+#rates small{font-size:13px;font-weight:600}
+@media(max-width:680px){#rates{gap:6px;margin-bottom:18px}#rates a{flex-direction:column;gap:1px;font-size:15px;min-height:56px}#rates small{font-size:12px}}
