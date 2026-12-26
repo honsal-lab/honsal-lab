@@ -59,7 +59,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "지름 26cm로 작은 조리대에서는 공간을 많이 차지할 수 있습니다. 결제 전 와우 쿠폰 적용 여부와 배송비 포함 금액을 확인하세요.",
       "url": "https://link.coupang.com/a/jNEoMRhuE0",
-      "badge": "30%대"
+      "badge": "30%대",
+      "image": "img/skall-pot-26.jpg"
     },
     {
       "id": "vinegar-500x3",
@@ -83,7 +84,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "세 병을 합하면 1.5L입니다. 일반 로켓배송은 19,800원 이상 무료배송으로 안내되니 결제 전 배송비 포함 금액을 확인하세요.",
       "url": "https://link.coupang.com/a/jNCgAVzDP2",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/vinegar-500x3.jpg"
     },
     {
       "id": "sponge-10",
@@ -107,7 +109,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "10개 묶음이라 한 개만 필요한 경우에는 수량을 확인하세요. 일반 로켓배송은 19,800원 이상 무료배송으로 안내되니 결제 전 배송비 포함 금액을 확인하세요.",
       "url": "https://link.coupang.com/a/jNz7sHhZAq",
-      "badge": "10%대"
+      "badge": "10%대",
+      "image": "img/sponge-10.png"
     },
     {
       "id": "pork-700x6",
@@ -131,11 +134,15 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "냉장 보관하는 총 4.2kg 묶음입니다. 소비기한이 2026년 12월 30일 또는 이후로 표시돼 있어 기한 안에 먹을 수 있는지 확인하세요.",
       "url": "https://link.coupang.com/a/jNvQnWeCv6",
-      "badge": "핫딜"
+      "badge": "핫딜",
+      "image": "img/pork-700x6.jpg"
     },
     {
       "id": "sweet-tomato-1200x4",
-      "unit": {"n": 48, "name": "100g"},
+      "unit": {
+        "n": 48,
+        "name": "100g"
+      },
       "itemId": "4744789493-19394219051",
       "title": "스윗토 스테비아 대추방울토마토 1.2kg × 4팩",
       "options": [
@@ -156,11 +163,15 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "총 4.8kg입니다. 다 먹을 수 있는 양인지, 새벽배송 가능 지역과 회원 조건, 결제 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jNgQdpXq2K",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/sweet-tomato-1200x4.jpg"
     },
     {
       "id": "frog-glove-400",
-      "unit": {"n": 400, "name": "1장"},
+      "unit": {
+        "n": 400,
+        "name": "1장"
+      },
       "itemId": "5896613241-12174783877",
       "title": "프로그 고탄력 프리미엄 위생장갑 200개입 × 2개",
       "options": [
@@ -181,11 +192,15 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "총 400개 묶음입니다. 구매 전 수량과 쿠폰 적용 여부, 결제 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jNanYEHl1M",
-      "badge": "30%대"
+      "badge": "30%대",
+      "image": "img/frog-glove-400.jpg"
     },
     {
       "id": "apple-1500x5",
-      "unit": {"n": 5, "name": "1팩"},
+      "unit": {
+        "n": 5,
+        "name": "1팩"
+      },
       "itemId": "6283834976-29608427304",
       "title": "다조은 고산지 사과 소과 8-9입 1.5kg × 5개",
       "options": [
@@ -206,11 +221,15 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "1팩은 12,800원, 2팩은 24,830원으로 5팩 묶음보다 팩당 가격이 낮았습니다. 보관 공간과 결제 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jNambZ7ig0",
-      "badge": "30%대"
+      "badge": "30%대",
+      "image": "img/apple-1500x5.jpg"
     },
     {
       "id": "pineapple-198x24",
-      "unit": {"n": 24, "name": "1컵"},
+      "unit": {
+        "n": 24,
+        "name": "1컵"
+      },
       "itemId": "1464561987-19233097927",
       "title": "돌 후룻컵 스위티오 파인애플컵 198g × 1개입 × 24개",
       "options": [
@@ -231,11 +250,15 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "24개 묶음이라 보관 공간이 필요합니다. 구매 전 재고와 소비기한, 결제 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jM54Ua5EZ2",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/pineapple-198x24.jpg"
     },
     {
       "id": "pulmuone-noodle-10",
-      "unit": {"n": 20, "name": "1인분"},
+      "unit": {
+        "n": 20,
+        "name": "1인분"
+      },
       "itemId": "111268957-29609171682",
       "title": "풀무원 평양 냉면 2인분 846g × 10개",
       "options": [
@@ -256,11 +279,15 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "냉장 보관하는 10개 묶음입니다. 냉장고 여유 공간과 소비기한, 결제 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jM3UW96Sv6",
-      "badge": "10%대"
+      "badge": "10%대",
+      "image": "img/pulmuone-noodle-10.jpg"
     },
     {
       "id": "illy-decaf-30",
-      "unit": {"n": 30, "name": "1개"},
+      "unit": {
+        "n": 30,
+        "name": "1개"
+      },
       "itemId": "9245990536-26709304698",
       "title": "일리 디카페이나토 캡슐커피 6.7g × 30개입 × 1개",
       "options": [
@@ -281,7 +308,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "머신에 따라 캡슐이 맞지 않을 수 있습니다. 구매 전 호환 규격과 결제 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jM1MM0GjbE",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/illy-decaf-30.jpg"
     },
     {
       "id": "doble-pink-m",
@@ -305,11 +333,15 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "가로가 34.5cm라 좁은 조리대에서는 공간이 부족할 수 있습니다. 결제 전 배송비 포함 금액을 확인하세요.",
       "url": "https://link.coupang.com/a/jMXuZQ6FNI",
-      "badge": "10%대"
+      "badge": "10%대",
+      "image": "img/doble-pink-m.jpg"
     },
     {
       "id": "glove-blue-m6",
-      "unit": {"n": 6, "name": "1켤레"},
+      "unit": {
+        "n": 6,
+        "name": "1켤레"
+      },
       "itemId": "154237225-17550259444",
       "title": "생활공작소 라텍스 고무장갑 일반형 파스텔블루 중(M) × 6개",
       "options": [
@@ -330,11 +362,15 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "중형 6개 묶음이라 손에 맞지 않으면 남을 수 있습니다. 구매 전 크기와 결제 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jMVl6b5tf2",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/glove-blue-m6.png"
     },
     {
       "id": "nongshim-124x32",
-      "unit": {"n": 32, "name": "1봉"},
+      "unit": {
+        "n": 32,
+        "name": "1봉"
+      },
       "itemId": "8534726504-24706258061",
       "title": "농심 라면 124g × 32개",
       "options": [
@@ -355,7 +391,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "32개 묶음이라 보관 공간과 소비기한을 먼저 확인하세요. 결제 전 구성과 배송비 포함 총액도 확인하세요.",
       "url": "https://link.coupang.com/a/jMMPuipIWq",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/nongshim-124x32.jpg"
     },
     {
       "id": "binch-204",
@@ -379,11 +416,15 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "결제 전 쿠폰 적용 여부와 배송비 포함 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jMEo7CIY3w",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/binch-204.jpg"
     },
     {
       "id": "g7-50",
-      "unit": {"n": 50, "name": "1봉"},
+      "unit": {
+        "n": 50,
+        "name": "1봉"
+      },
       "itemId": "9279699461-14277170729",
       "title": "G7 3 in 1 커피믹스 16g × 50개입",
       "image": "img/g7-50.jpg",
@@ -429,11 +470,15 @@
       "checkedAt": "2026-12-26 08:43 KST",
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "주문 전 소비기한과 쿠폰 적용 여부를 확인하세요.",
-      "badge": "10%대"
+      "badge": "10%대",
+      "image": "img/mong-shell-408.jpg"
     },
     {
       "id": "jeju-barley-5kg",
-      "unit": {"n": 5, "name": "1kg"},
+      "unit": {
+        "n": 5,
+        "name": "1kg"
+      },
       "itemId": "9212288931-28120687383",
       "title": "국내산 해풍맞은 제주도 찰보리쌀 5kg × 1개",
       "image": "img/jeju-barley-5kg.jpg",
@@ -484,7 +529,10 @@
     },
     {
       "id": "bibigo-popcorn-24",
-      "unit": {"n": 24, "name": "1봉"},
+      "unit": {
+        "n": 24,
+        "name": "1봉"
+      },
       "itemId": "9560689280-29237900935",
       "title": "[쿠폰 적용가] 비비고 단짠단짠 김 팝콘 80g × 24개",
       "image": "img/bibigo-popcorn-24.jpg",
