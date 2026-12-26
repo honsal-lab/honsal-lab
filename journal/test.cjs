@@ -32,6 +32,10 @@ const storefront=JSON.parse(fs.readFileSync(root+'/deals.json'))
 a([...storefront.deals,...storefront.external].every(qualifies))
 const home=fs.readFileSync(root+'/index.html','utf8')
 for(const x of storefront.external)a(home.includes('최근 3주 평균 '+x.normalPrice.toLocaleString('ko-KR')+'원 대비 '))
+// 가격이 오르면 tools/coupang-scan/guard.cjs 가 이 번호로 찾아 바로 내린다
+const linked=storefront.deals.filter(d=>/coupang\.com/.test(d.url))
+for(const d of linked)a.match(String(d.itemId),/^\d+-\d+$/,d.id+': deals.json에 itemId(쿠팡 상품번호-옵션번호)를 넣어야 자동 가격 점검이 됩니다')
+a.equal(new Set(linked.map(d=>d.itemId)).size,linked.length,'같은 쿠팡 상품이 두 번 올라가 있습니다')
 console.log('All-store discount and evidence checks OK')
 
 const pick=require('./market.js')
