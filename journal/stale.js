@@ -17,5 +17,6 @@ else {
     }
   }
   mark()
+  setInterval(mark,60000) // 켜 둔 화면에서도 24시간이 지나면 안내한다
   document.addEventListener('visibilitychange',mark)
 }

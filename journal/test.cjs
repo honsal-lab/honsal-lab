@@ -31,7 +31,7 @@ for(const change of [{price:90001},{price:0},{priceBasis:'3주 미확인'},{pric
 const storefront=JSON.parse(fs.readFileSync(root+'/deals.json'))
 a([...storefront.deals,...storefront.external].every(qualifies))
 const home=fs.readFileSync(root+'/index.html','utf8')
-for(const x of storefront.external)a(home.includes('최근 3주 평균 '+x.normalPrice.toLocaleString('ko-KR')+'원 대비 '))
+for(const x of storefront.external.filter(x=>!x.stock||x.stock==='판매 중'))a(home.includes('최근 3주 평균 '+x.normalPrice.toLocaleString('ko-KR')+'원 대비 '))
 // 가격이 오르면 tools/coupang-scan/guard.cjs 가 이 번호로 찾아 바로 내린다
 const linked=storefront.deals.filter(d=>/coupang\.com/.test(d.url))
 for(const d of linked)a.match(String(d.itemId),/^\d+-\d+$/,d.id+': deals.json에 itemId(쿠팡 상품번호-옵션번호)를 넣어야 자동 가격 점검이 됩니다')
@@ -52,11 +52,11 @@ for(const x of mixed)a.deepEqual(pick(mixed,x.store,'','rate',1).visible,[x])
 const spread=[40,39.999,30,29.999,20,19.999,10,9.999].map((r,i)=>make(i,'naver',r))
 for(const [key,want] of [['hot',[40]],['30',[39.999,30]],['20',[29.999,20]],['10',[19.999,10]]])a.deepEqual(pick(spread,key,'','rate',1).visible.map(x=>x.rate),want,key)
 const shown=[...home.matchAll(/data-rate="([\d.]+)"/g)].map(m=>+m[1])
-const counts=[...home.matchAll(/<a href="\/#(hot|30|20|10)"[^>]*>[^<]*<small>(\d+)개/g)].map(m=>+m[2])
-a.deepEqual(counts,[[40,Infinity],[30,40],[20,30],[10,20]].map(([lo,hi])=>shown.filter(r=>r>=lo&&r<hi).length))
+const counts=[...home.matchAll(/<a href="\/#(all|hot|30|20|10)"[^>]*>[^<]*<small>(\d+)개/g)].map(m=>+m[2])
+a.deepEqual(counts,[[10,Infinity],[40,Infinity],[30,40],[20,30],[10,20]].map(([lo,hi])=>shown.filter(r=>r>=lo&&r<hi).length))
 a(!/생활 가이드|가격 기록|단가 계산기|views\.js|home\.js/.test(home))
 a(home.includes('market.js?v='))
-a.equal((home.split('<template')[0].match(/<article data-store=/g)||[]).length,Math.min(10,[...storefront.deals,...storefront.external].filter(x=>(!x.stock||x.stock==='판매 중')&&(x.normalPrice-x.price)*100>=40*x.normalPrice).length))
+a.equal((home.split('<template')[0].match(/<article data-store=/g)||[]).length,Math.min(10,[...storefront.deals,...storefront.external].filter(x=>!x.stock||x.stock==='판매 중').length),'첫 화면은 할인 상품을 할인율 순으로 10개까지 보인다')
 console.log('Market navigation, search, thresholds and 10/10/1 pagination OK')
 
 const extOffer=require('./market.cjs').externalOffer
