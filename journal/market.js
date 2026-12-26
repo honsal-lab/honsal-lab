@@ -21,6 +21,7 @@ else {
   const first=document.title
   let store,page,pending
   function render(index=1){
+    clearTimeout(pending)
     const r=selectPage(rows,store,$('search').value,$('sort').value,index)
     page=r.page
     $('count').textContent=r.total+'개'
@@ -49,7 +50,7 @@ else {
     $('title').textContent=names.get(store)
     document.title=store==='all'?first:names.get(store)+' | 혼살랩'
     $('rule').textContent='최근 3주 평균보다 '+(RATES[store]&&store!=='hot'&&store!=='all'?RATES[store].join('% 이상 ')+'% 미만':(store==='hot'?40:10)+'% 이상')+' 저렴한 상품'
-    $('search').value=''
+    if(store!=='all')$('search').value='' // 전체로 넓힐 때는 찾던 말을 남긴다
     render()
   }
   for(const b of document.querySelectorAll('#switch button'))b.onclick=()=>{

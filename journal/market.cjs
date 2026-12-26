@@ -9,6 +9,7 @@ function platform(x){
 }
 // 만들어 둔 작은 그림이 있으면 그것을 쓴다 (enhance.cjs 와 같은 이름 규칙)
 function thumb(image,out){
+  if(!fs.existsSync(image))return image
   const file='thumbs/'+require('node:crypto').createHash('sha256').update(fs.readFileSync(image)).digest('hex').slice(0,20)+'.webp'
   return fs.existsSync(out+file)?file:image
 }
