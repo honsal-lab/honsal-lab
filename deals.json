@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 12:13 KST",
+  "updatedAt": "2026-12-26 13:11 KST",
   "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "notice": "가격과 재고는 작성 시점 기준이며 판매처 사정에 따라 바뀔 수 있습니다.",
   "tiers": [
@@ -37,6 +37,29 @@
     }
   ],
   "deals": [
+    {
+      "id": "glove-blue-m6",
+      "title": "생활공작소 라텍스 고무장갑 일반형 파스텔블루 중(M) × 6개",
+      "options": [
+        "파스텔블루 중(M) × 6개"
+      ],
+      "summary": "파스텔블루 중(M) × 6개",
+      "price": 12150,
+      "normalPrice": 15320,
+      "discountPercent": 20.7,
+      "tier": "20",
+      "seller": "쿠팡",
+      "linkType": "제휴 링크",
+      "shipping": "확인한 로그인 계정 기준 무료배송",
+      "conditions": "2026년 12월 26일 13시 11분 확인한 3,570원 쿠폰 적용가는 12,150원으로 평균보다 약 20.7% 낮습니다. 계정과 시점에 따라 쿠폰과 배송비가 달라질 수 있습니다.",
+      "stock": "판매 중",
+      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 15,320원(2026년 12월 25일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
+      "checkedAt": "2026-12-26 13:11 KST",
+      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
+      "caution": "중형 6개 묶음이라 손에 맞지 않으면 남을 수 있습니다. 구매 전 크기와 결제 총액을 확인하세요.",
+      "url": "https://link.coupang.com/a/jMVl6b5tf2",
+      "badge": "20%대"
+    },
     {
       "id": "nongshim-124x32",
       "title": "농심 라면 124g × 32개",
@@ -162,16 +185,16 @@
       ],
       "summary": "1kg당 2,380원입니다.",
       "price": 11900,
-      "normalPrice": 20985,
-      "discountPercent": 43.2,
+      "normalPrice": 19976,
+      "discountPercent": 40.4,
       "tier": "40up",
       "seller": "쿠팡",
       "linkType": "제휴 링크",
-      "shipping": "와우 회원 무료배송 기준입니다. 비회원은 배송비를 확인하세요.",
-      "conditions": "별도 쿠폰 없이 확인한 가격입니다.",
+      "shipping": "확인한 로그인 계정 기준 무료배송",
+      "conditions": "2026년 12월 26일 13시 11분 별도 쿠폰 없이 확인한 11,900원은 평균보다 약 40.4% 낮습니다.",
       "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 20,985원 (2026년 12월 22일 기준)",
-      "checkedAt": "2026-12-22 03:48 KST",
+      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 19,976원(2026년 12월 24일 기준).",
+      "checkedAt": "2026-12-26 13:11 KST",
       "checkedMethod": "쿠팡 와우 계정 상품 화면과 https://www.lowchart.com/9212288931-28120687383 대조",
       "caution": "5kg을 보관할 밀폐용기와 공간을 확인하세요. 가격과 쿠폰 혜택은 바뀔 수 있고 과거 쿠폰·배송 조건은 현재와 다를 수 있습니다.",
       "url": "https://link.coupang.com/a/jFC4DQoh3c",
