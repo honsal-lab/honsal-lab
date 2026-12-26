@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 09:22 KST",
+  "updatedAt": "2026-12-26 10:13 KST",
   "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "notice": "가격과 재고는 작성 시점 기준이며 판매처 사정에 따라 바뀔 수 있습니다.",
   "tiers": [
@@ -82,29 +82,6 @@
       "checkedMethod": "쿠팡 상품 페이지와 동일 옵션 가격 이력 대조",
       "caution": "계정별 혜택과 결제 전 배송비 포함 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jCkRIhXxMi",
-      "badge": "20%대"
-    },
-    {
-      "id": "jin-hot-110x6",
-      "title": "[쿠폰 적용가] 오뚜기 진라면 매운맛 용기 110g × 6개",
-      "options": [
-        "110g × 6개"
-      ],
-      "summary": "110g × 6개",
-      "price": 4330,
-      "normalPrice": 6060,
-      "discountPercent": 28.5,
-      "tier": "20",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "url": "https://link.coupang.com/a/jE1zjWZUIe",
-      "shipping": "와우 계정에서 무료배송 확인. 계정별 혜택 및 판매가가 달라질 수 있으니 결제 전 배송비 포함 총액을 확인하세요.",
-      "conditions": "1,860원 쿠폰 적용가 4,330원, 무료배송입니다. 쿠폰 미적용 시 할인 기준에 미달할 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 6,060원. 과거 쿠폰·배송 조건은 다를 수 있습니다.",
-      "checkedAt": "2026-12-21 19:03 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "주문 전 소비기한과 쿠폰 적용 여부를 확인하세요.",
       "badge": "20%대"
     },
     {
