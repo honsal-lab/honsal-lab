@@ -59,7 +59,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "소비기한은 2027년 4월 2일 또는 그 이후로 표시됩니다. 56개 묶음이므로 기한 안에 먹을 수 있는 양인지 살펴보세요. 결제 전 재고와 배송비 포함 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jN8p4QKzEy",
-      "badge": "30%대"
+      "badge": "30%대",
+      "image": "img/oz-jjajang-180x56.png"
     },
     {
       "id": "frog-grey-60x5",
@@ -83,7 +84,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "과거 쿠폰과 배송비 반영 여부는 미확인입니다. 총 300매로 한 장당 48원입니다. 보관할 공간과 결제 전 쿠폰 적용 여부를 확인하세요.",
       "url": "https://link.coupang.com/a/jN39jIqS6e",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/frog-grey-60x5.png"
     },
     {
       "id": "chuncheon-850x6",
@@ -107,7 +109,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "과거 쿠폰과 배송비 반영 여부는 미확인입니다. 냉장 보관하는 총 5.1kg 묶음입니다. 소비기한은 2026년 12월 31일 또는 그 이후로 표시돼요. 단기간에 먹기 어렵다면 소량 구성을 비교하세요.",
       "url": "https://link.coupang.com/a/jN4aj0riz6",
-      "badge": "30%대"
+      "badge": "30%대",
+      "image": "img/chuncheon-850x6.jpg"
     },
     {
       "id": "pulmuone-aglio-144x10",
@@ -131,7 +134,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "10개 묶음이므로 기한 안에 먹을 수 있는 양인지 먼저 살펴보세요. 표시된 소비기한은 2027년 1월 15일 또는 그 이후입니다. 결제 전 보관 공간과 배송비 포함 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jNZPR1O80i",
-      "badge": "30%대"
+      "badge": "30%대",
+      "image": "img/pulmuone-aglio-144x10.png"
     },
     {
       "id": "salmon-1kgx3",
@@ -155,7 +159,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "냉장 생연어 3kg은 혼자 먹기에 양이 많습니다. 표시된 소비기한은 2027년 1월 1일 또는 그 이후입니다. 결제 전에 기한 내 소비할 수 있는 양과 냉장 공간을 확인하세요.",
       "url": "https://link.coupang.com/a/jNTncedX4e",
-      "badge": "30%대"
+      "badge": "30%대",
+      "image": "img/salmon-1kgx3.jpg"
     },
     {
       "id": "pasta-1292x2",
@@ -179,7 +184,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "4인용 두 팩이라 혼자 먹기에는 양이 많습니다. 표시된 소비기한은 2027년 3월 5일 또는 그 이후입니다. 결제 전 보관 공간과 배송비 포함 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jNRf9vdQPs",
-      "badge": "10%대"
+      "badge": "10%대",
+      "image": "img/pasta-1292x2.png"
     },
     {
       "id": "balloon-400x10",
@@ -203,7 +209,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "10개 한 묶음으로, 용기 하나당 1,990원입니다. 10개 구성이라 한두 개만 필요하다면 수량이 많고 보관 공간도 필요합니다. 일반 로켓배송은 19,800원 이상 무료배송으로 안내됩니다.",
       "url": "https://link.coupang.com/a/jNMXVjVov6",
-      "badge": "30%대"
+      "badge": "30%대",
+      "image": "img/balloon-400x10.png"
     },
     {
       "id": "oslo-350-ivory",
@@ -227,7 +234,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "일반 배송 기준 금액보다 3,800원 낮아 단독 주문 시 배송비를 확인하세요. 일반 로켓배송은 19,800원 이상 무료배송으로 안내됩니다.",
       "url": "https://link.coupang.com/a/jNMYARNjDE",
-      "badge": "10%대"
+      "badge": "10%대",
+      "image": "img/oslo-350-ivory.jpg"
     },
     {
       "id": "skall-pot-26",
