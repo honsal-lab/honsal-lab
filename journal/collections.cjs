@@ -19,7 +19,7 @@ module.exports=({out,save})=>{
  save('index.html',withStyle(home.replace('<section id="products"',menu('')+'<section id="products"')))
  groups.forEach(([slug,name,title,lead,section,match,guide,advice],i)=>{
    const url='/pick/'+slug+'/'
-   let top=home.slice(0,home.indexOf('<main')).replace(/<script[\s\S]*?<\/script>/g,'').replace(/<title>.*?<\/title>/,'<title>'+name+' | 혼살랩</title>').replace(/<meta (?:name="description"|property="og:[^"]+")[^>]*>/g,'').replace('https://honsal-lab.pages.dev/"','https://honsal-lab.pages.dev'+url+'"').replaceAll(' aria-current="page"','')
+   let top=home.slice(0,home.indexOf('<main')).replace(/<script[\s\S]*?<\/script>/g,'').replace(/<title>.*?<\/title>/,'<title>'+name+' | 혼살랩</title>').replace(/<meta (?:name="description"|property="og:[^"]+")[^>]*>/g,'').replace('</title>','</title><meta name="description" content="'+esc(lead)+'">').replace('https://honsal-lab.pages.dev/"','https://honsal-lab.pages.dev'+url+'"').replaceAll(' aria-current="page"','')
    const notice=home.match(/<p class="notice">.*?<\/p>/)[0]
    save('pick/'+slug+'/index.html',withStyle(top).replace('</head>',stale+'</head>')+'<main class="wrap collection">'+menu(slug)+'<h1>'+esc(title)+'</h1><p class="lead">'+esc(lead)+'</p><a class="how" href="/blog/'+guide+'/">'+advice+' →</a><section id="products"><h2>'+section+' · '+lists[i].length+'개</h2>'+notice+'<div id="deals">'+(lists[i].join('')||'조건에 맞는 상품을 확인 중입니다.')+'</div></section></main>'+home.slice(home.indexOf('<footer')))
    const file='blog/'+guide+'/index.html'

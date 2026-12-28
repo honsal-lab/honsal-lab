@@ -13,7 +13,7 @@ else {
       const p=document.createElement('p')
       p.className='stale'
       p.textContent='가격 재확인 필요 · 확인한 지 24시간이 지났어요'
-      el.querySelector('.money').after(p)
+      el.querySelector('.money')?.after(p)
     }
   }
   mark()
