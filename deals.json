@@ -59,7 +59,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "사용 전 제품에 표시된 설치 방법과 주의사항을 확인하세요.",
       "url": "https://link.coupang.com/a/jPZ6pXYyiq",
-      "badge": "10%대"
+      "badge": "10%대",
+      "image": "img/homeblin-b144-4.png"
     },
     {
       "id": "hikari-sky-200",
@@ -83,7 +84,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "평소 마시는 양에 200ml가 충분한지, 결제할 때 쿠폰이 적용됐는지 확인하세요.",
       "url": "https://link.coupang.com/a/jPZ5vwDEK4",
-      "badge": "30%대"
+      "badge": "30%대",
+      "image": "img/hikari-sky-200.jpg"
     },
     {
       "id": "hakoya-soba-12",
@@ -107,7 +109,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "냉동 보관할 양이 총 11.376kg입니다. 냉동실 공간과 소비기한 안에 먹을 수 있는 양을 먼저 확인하세요.",
       "url": "https://link.coupang.com/a/jPZ36tgWIe",
-      "badge": "핫딜"
+      "badge": "핫딜",
+      "image": "img/hakoya-soba-12.jpg"
     },
     {
       "id": "uno-hotdog-125",
