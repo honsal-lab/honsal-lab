@@ -16,7 +16,7 @@ function card(v,deals){
   '<a class="again" href="'+watch+'" target="_blank" rel="noopener">영상 다시 보기</a></div></article>'
 }
 module.exports=({out,save,data})=>{
- const home=fs.readFileSync(out+'index.html','utf8'),videos=(data.youtube||[]).filter(v=>/^[\w-]{11}$/.test(v.id)&&v.title&&(!v.url||/^https:\/\/link\.coupang\.com\/a\/\w+$/.test(v.url)))
+ const home=fs.readFileSync(out+'index.html','utf8'),videos=[].concat(data.youtube||[]).filter(v=>v&&/^[\w-]{11}$/.test(v.id)&&v.title&&(!v.url||/^https:\/\/link\.coupang\.com\/a\/\w+$/.test(v.url)))
  const top=home.slice(0,home.indexOf('<main')).replace(/<script[\s\S]*?<\/script>/g,'').replace(/<title>.*?<\/title>/,'<title>영상에서 본 상품 | 혼살랩</title><meta name="description" content="혼자살기연구소 쇼츠에 나온 상품의 지금 값과 할인이 끝났는지를 영상별로 보여 드려요.">').replace(/<meta (?:name="description" content="자취|property="og:[^"]+")[^>]*>/g,'').replace('https://honsal-lab.pages.dev/"','https://honsal-lab.pages.dev/youtube/"').replaceAll(' aria-current="page"','').replace('<body data-mode="list">','<body>').replace('#products">가격 목록','#deals">영상 목록')
  const stale=/<script defer src="\/stale\.js[^>]*><\/script>/.exec(home)[0]
  save('youtube/index.html',top.replace('</head>','<meta name="robots" content="noindex">'+stale+style+'</head>')+'<main class="wrap tube"><h1>영상에서 본 상품</h1><p class="lead">보신 영상을 찾아 주세요. 값은 영상을 올린 뒤에 바뀌기도 해서, 여기에는 마지막으로 확인한 값을 적어요.</p><p class="notice">'+esc(data.disclosure)+'</p><div id="deals">'+(videos.map(v=>card(v,data.deals)).join('')||'<p>아직 올린 영상이 없어요.</p>')+'</div></main>'+home.slice(home.indexOf('<footer')).replace(/<template[\s\S]*?<\/template>/g,''))
