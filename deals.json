@@ -59,7 +59,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "과거 쿠폰과 배송비 반영 여부는 미확인입니다. 반품 상품과 구분하고 설치 공간과 구성품을 확인하세요.",
       "url": "https://link.coupang.com/a/jQz8Kea6lU",
-      "badge": "10%대"
+      "badge": "10%대",
+      "image": "img/trueliving-tl-ov120.jpg"
     },
     {
       "id": "pulmuone-jjajang-660x16",
@@ -83,7 +84,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "과거 쿠폰과 배송비 반영 여부는 미확인입니다. 총 32인분 대용량입니다. 냉장 보관 공간과 기한 내 소비 가능 여부를 먼저 확인하세요.",
       "url": "https://link.coupang.com/a/jQz9st2IE0",
-      "badge": "30%대"
+      "badge": "30%대",
+      "image": "img/pulmuone-jjajang-660x16.jpg"
     },
     {
       "id": "pocachip-cheese-60x2",
@@ -107,7 +109,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "과거 쿠폰과 배송비 반영 여부는 미확인입니다. 두 봉지가 필요한지 살펴보고 결제 전 배송비를 포함한 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jQxYVWyTme",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/pocachip-cheese-60x2.jpg"
     },
     {
       "id": "georgia-latte-470x24",
@@ -131,7 +134,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "과거 쿠폰과 배송비 반영 여부는 미확인입니다. 24병을 둘 공간과 결제 전 쿠폰 적용 여부를 확인하세요.",
       "url": "https://link.coupang.com/a/jQxZLw7AbY",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/georgia-latte-470x24.jpg"
     },
     {
       "id": "hellokitchen-100ml-4",
