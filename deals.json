@@ -59,7 +59,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "냉장 보관할 공간과 소비기한을 확인하세요. 비회원 가격과 과거 쿠폰·배송비 반영 여부는 미확인입니다.",
       "url": "https://link.coupang.com/a/jRfPBckoBo",
-      "badge": "30%대"
+      "badge": "30%대",
+      "image": "img/ottogi-bologna-1292x2.png"
     },
     {
       "id": "cj-inari-400x30",
@@ -83,7 +84,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "냉장 보관할 공간과 소비기한을 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
       "url": "https://link.coupang.com/a/jRbykaL7C0",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/cj-inari-400x30.jpg"
     },
     {
       "id": "stanley-quencher-rosequartz-1180",
@@ -107,7 +109,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "색상과 용량, 결제 전 쿠폰 적용 여부를 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
       "url": "https://link.coupang.com/a/jQ7iu0Bl3A",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/stanley-quencher-rosequartz-1180.jpg"
     },
     {
       "id": "cj-rice-noodles-375x30",
@@ -131,7 +134,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "냉장 보관할 공간과 소비기한을 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
       "url": "https://link.coupang.com/a/jQ7hOhAPVA",
-      "badge": "10%대"
+      "badge": "10%대",
+      "image": "img/cj-rice-noodles-375x30.jpg"
     },
     {
       "id": "charmgreen-refill-1200x20",
@@ -155,7 +159,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "리필용 제품입니다. 사용할 용기와 20개를 둘 공간이 있는지 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
       "url": "https://link.coupang.com/a/jQ31Oc9WvY",
-      "badge": "20%대"
+      "badge": "20%대",
+      "image": "img/charmgreen-refill-1200x20.jpg"
     },
     {
       "id": "bibigo-tteokgalbi-450x15",
@@ -179,7 +184,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "냉동 보관이 필요한 대용량입니다. 냉동고 공간과 표시 기한 안에 먹을 수 있는 양인지 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
       "url": "https://link.coupang.com/a/jQZJJmRE60",
-      "badge": "30%대"
+      "badge": "30%대",
+      "image": "img/bibigo-tteokgalbi-450x15.jpg"
     },
     {
       "id": "pril-orange-1lx2",
