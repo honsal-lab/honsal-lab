@@ -38,31 +38,6 @@
   ],
   "deals": [
     {
-      "id": "ottogi-bologna-1292x2",
-      "itemId": "111244699-22126124347",
-      "title": "[와우 할인가] 오뚜기 미트 볼로냐 파스타 4인 1.292kg × 2개",
-      "options": [
-        "1.292kg × 2개"
-      ],
-      "summary": "한 개에 4인분씩 총 8인분입니다.",
-      "price": 15500,
-      "normalPrice": 19386,
-      "discountPercent": 20.05,
-      "tier": "20",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 와우 계정 기준 무료배송",
-      "conditions": "와우 할인가입니다. 별도 쿠폰 적용 표시는 없었습니다. 비회원 가격은 확인하지 못했습니다. 계정과 구매 시점에 따라 가격과 배송 조건이 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 19,386원(2026년 12월 29일 기준).",
-      "checkedAt": "2026-12-29 16:17 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "냉장 보관할 공간과 소비기한을 확인하세요. 비회원 가격과 과거 쿠폰·배송비 반영 여부는 미확인입니다.",
-      "url": "https://link.coupang.com/a/jRfPBckoBo",
-      "badge": "20%대",
-      "image": "img/ottogi-bologna-1292x2.png"
-    },
-    {
       "id": "cj-inari-400x30",
       "itemId": "1357080183-29609012390",
       "title": "CJ씨푸드 한입사각유부초밥 400g × 30개",
@@ -336,31 +311,6 @@
       "url": "https://link.coupang.com/a/jQxYVWyTme",
       "badge": "20%대",
       "image": "img/pocachip-cheese-60x2.jpg"
-    },
-    {
-      "id": "georgia-latte-470x24",
-      "itemId": "6925255684-16737825985",
-      "title": "조지아 라떼 커피 470ml × 24개",
-      "options": [
-        "470ml × 24개"
-      ],
-      "summary": "와우 쿠폰 적용 시 한 병에 약 830원입니다.",
-      "price": 19910,
-      "normalPrice": 26034,
-      "discountPercent": 23.52,
-      "tier": "20",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 와우 계정 기준 무료배송입니다. 일반 로켓배송은 19,800원 이상 구매 시 무료입니다.",
-      "conditions": "와우 쿠폰 2,000원이 이미 적용된 가격입니다. 계정과 시점에 따라 쿠폰, 배송비와 가격이 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 26,034원(2026년 12월 28일 기준).",
-      "checkedAt": "2026-12-28 17:44 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "과거 쿠폰과 배송비 반영 여부는 미확인입니다. 24병을 둘 공간과 결제 전 쿠폰 적용 여부를 확인하세요.",
-      "url": "https://link.coupang.com/a/jQxZLw7AbY",
-      "badge": "20%대",
-      "image": "img/georgia-latte-470x24.jpg"
     },
     {
       "id": "banchan-ogurakji-10",
