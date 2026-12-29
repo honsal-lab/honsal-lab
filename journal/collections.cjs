@@ -27,4 +27,5 @@ module.exports=({out,save})=>{
  })
  const sitemap=read('sitemap.xml')
  save('sitemap.xml',sitemap.replace('</urlset>',groups.map(g=>'<url><loc>https://honsal-lab.pages.dev/pick/'+g[0]+'/</loc></url>').join('')+'</urlset>'))
+ try{require('./first-room.cjs')({out,save})}catch(e){console.warn('첫 자취 예산표를 건너뜀: '+e.message)} // 이 쪽 때문에 빌드가 멈추면 끝난 할인을 내리는 일까지 멈춘다
 }

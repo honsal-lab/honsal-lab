@@ -1,0 +1,26 @@
+.room .hint{font-size:15px;line-height:1.7}
+.room legend{margin-bottom:4px}
+.room fieldset select,.room fieldset button{width:100%;margin-top:5px}
+.room fieldset .hint{margin:8px 0 0}
+.tablebox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px 16px}
+#goods{width:100%;border-collapse:collapse}
+#goods th,#goods td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line)}
+#goods tr:last-child :is(th,td){border-bottom:0}
+#goods thead th{font-size:14px;color:#66675f}
+#goods tbody th{font-weight:600}
+#goods input{width:92px}
+#goods input:disabled{background:#f0f1ed;color:#8b8d85}
+#result{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 16px}
+#result>div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+#result dt{font-weight:700}
+#result dd{margin:2px 0 0;font-size:26px;font-weight:800;letter-spacing:-.04em;color:#b63307}
+#result .sub{font-size:14px;font-weight:400;letter-spacing:0;color:#545650;line-height:1.6}
+#lists h3{font-size:18px;margin:26px 0 6px}
+#lists ul{list-style:none;margin:0;padding:0}
+#lists li{border-bottom:1px solid var(--line)}
+.room #lists label{display:flex;gap:12px;align-items:flex-start;font-weight:400;margin:0;padding:11px 0;line-height:1.7;cursor:pointer}
+.room #lists input{flex:none;width:22px;height:22px;min-height:0;margin:3px 0 0;accent-color:#226451}
+#lists input:checked+span{color:#66675f;text-decoration:line-through}
+#lists b{font-weight:700}
+@media(max-width:610px){#result{grid-template-columns:1fr}.tablebox{padding:2px 10px}#goods th,#goods td{padding:8px 3px}#goods input{width:74px}#goods select{padding:10px 6px}}
+@media print{.site-header,.labnav,.labfoot,.skip-link,.noprint,#cap{display:none!important}.room{max-width:none;padding:0}.room #lists label{padding:5px 0}#lists li,#result>div,#goods tr{break-inside:avoid}}
