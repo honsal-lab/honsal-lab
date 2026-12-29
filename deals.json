@@ -38,31 +38,6 @@
   ],
   "deals": [
     {
-      "id": "pril-orange-1lx2",
-      "itemId": "8189756332-23503923548",
-      "title": "프릴 시크릿오브 베이킹소다 주방세제 상큼한 오렌지향 1L × 2개",
-      "options": [
-        "오렌지향 1L × 2개"
-      ],
-      "summary": "와우 회원가로 100mL당 441원입니다.",
-      "price": 8820,
-      "normalPrice": 10840,
-      "discountPercent": 18.63,
-      "tier": "10",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 와우 회원 계정 기준 무료배송",
-      "conditions": "와우 할인가입니다. 별도 쿠폰 적용 표시는 없었습니다. 계정과 구매 시점에 따라 가격과 배송 조건이 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 10,840원(2026년 12월 28일 기준).",
-      "checkedAt": "2026-12-28 22:42 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "결제 전에 2개 구성과 와우 할인 적용 여부를 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
-      "url": "https://link.coupang.com/a/jQTrOsgqXY",
-      "badge": "10%대",
-      "image": "img/pril-orange-1lx2.png"
-    },
-    {
       "id": "pocachip-cheese-60x2",
       "itemId": "9702148649-29028525565",
       "title": "포카칩 오리온 황치즈 60g × 2개",
