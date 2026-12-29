@@ -38,106 +38,6 @@
   ],
   "deals": [
     {
-      "id": "cj-inari-400x30",
-      "itemId": "1357080183-29609012390",
-      "title": "CJ씨푸드 한입사각유부초밥 400g × 30개",
-      "options": [
-        "400g × 30개"
-      ],
-      "summary": "개당 4,190원으로 확인 당시 1개 옵션과 같습니다. 할인율은 같은 30개 구성의 과거 평균과 비교했습니다.",
-      "price": 125700,
-      "normalPrice": 157138,
-      "discountPercent": 20.01,
-      "tier": "20",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "별도 쿠폰이나 회원 한정 표시는 없었습니다. 가격과 배송 조건은 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 157,138원(2026년 12월 28일 기준).",
-      "checkedAt": "2026-12-29 02:52 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "냉장 보관할 공간과 소비기한을 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
-      "url": "https://link.coupang.com/a/jRbykaL7C0",
-      "badge": "20%대",
-      "image": "img/cj-inari-400x30.jpg"
-    },
-    {
-      "id": "cj-rice-noodles-375x30",
-      "itemId": "1357045177-29609012251",
-      "title": "CJ제일제당 베트남식 쌀국수 2인 375g × 30개",
-      "options": [
-        "375g × 30개"
-      ],
-      "summary": "30개 묶음으로 한 개당 약 4,890원입니다.",
-      "price": 146710,
-      "normalPrice": 174700,
-      "discountPercent": 16.02,
-      "tier": "10",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "별도 쿠폰이나 회원 한정 표시는 확인되지 않았습니다. 가격과 배송 조건은 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 174,700원(2026년 12월 28일 기준).",
-      "checkedAt": "2026-12-29 01:54 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "냉장 보관할 공간과 소비기한을 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
-      "url": "https://link.coupang.com/a/jQ7hOhAPVA",
-      "badge": "10%대",
-      "image": "img/cj-rice-noodles-375x30.jpg"
-    },
-    {
-      "id": "charmgreen-refill-1200x20",
-      "itemId": "7867434239-27240176137",
-      "title": "참그린 레몬 녹차 뽀드득 어드밴스 주방세제 리필 1.2L × 20개",
-      "options": [
-        "리필 1.2L × 20개"
-      ],
-      "summary": "총 24L로 100mL당 약 173원입니다.",
-      "price": 41550,
-      "normalPrice": 52555,
-      "discountPercent": 20.94,
-      "tier": "20",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "별도 쿠폰이나 회원 한정 표시는 확인되지 않았습니다. 가격과 배송 조건은 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 52,555원(2026년 12월 28일 기준).",
-      "checkedAt": "2026-12-29 01:09 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "리필용 제품입니다. 사용할 용기와 20개를 둘 공간이 있는지 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
-      "url": "https://link.coupang.com/a/jQ31Oc9WvY",
-      "badge": "20%대",
-      "image": "img/charmgreen-refill-1200x20.jpg"
-    },
-    {
-      "id": "bibigo-tteokgalbi-450x15",
-      "itemId": "6451121462-29608990963",
-      "title": "비비고 남도떡갈비 (냉동) 450g × 15개",
-      "options": [
-        "냉동 450g × 15개"
-      ],
-      "summary": "총 6.75kg으로 100g당 약 1,370원입니다.",
-      "price": 92470,
-      "normalPrice": 145831,
-      "discountPercent": 36.59,
-      "tier": "30",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "별도 쿠폰이나 회원 한정 표시는 확인되지 않았습니다. 가격과 배송 조건은 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 145,831원(2026년 12월 28일 기준).",
-      "checkedAt": "2026-12-29 00:11 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "냉동 보관이 필요한 대용량입니다. 냉동고 공간과 표시 기한 안에 먹을 수 있는 양인지 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
-      "url": "https://link.coupang.com/a/jQZJJmRE60",
-      "badge": "30%대",
-      "image": "img/bibigo-tteokgalbi-450x15.jpg"
-    },
-    {
       "id": "pril-orange-1lx2",
       "itemId": "8189756332-23503923548",
       "title": "프릴 시크릿오브 베이킹소다 주방세제 상큼한 오렌지향 1L × 2개",
@@ -161,81 +61,6 @@
       "url": "https://link.coupang.com/a/jQTrOsgqXY",
       "badge": "10%대",
       "image": "img/pril-orange-1lx2.png"
-    },
-    {
-      "id": "ottogi-pepper-48",
-      "itemId": "8402222696-29196601645",
-      "title": "오뚜기 컵밥 얼큰순후추돼지국밥 311.5g × 48개",
-      "options": [
-        "311.5g × 48개"
-      ],
-      "summary": "48개 묶음으로 한 개당 약 1,585원입니다.",
-      "price": 76070,
-      "normalPrice": 88681,
-      "discountPercent": 14.22,
-      "tier": "10",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "별도 쿠폰이나 회원 한정 표시는 확인되지 않았습니다. 가격과 배송 조건은 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 88,681원(2026년 12월 28일 기준).",
-      "checkedAt": "2026-12-28 21:43 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "표시된 소비기한 또는 유통기한은 2027년 2월 21일 또는 그 이후입니다. 보관 공간과 표시 기한 안에 먹을 수 있는 양인지 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
-      "url": "https://link.coupang.com/a/jQO32WsmbI",
-      "badge": "10%대",
-      "image": "img/ottogi-pepper-48.png"
-    },
-    {
-      "id": "dongwon-yubu-500x10",
-      "itemId": "116332592-29608983886",
-      "title": "동원 슬라이스 유부 (냉동) 500g × 10개",
-      "options": [
-        "냉동 500g × 10개"
-      ],
-      "summary": "총 5kg으로 500g 한 팩당 6,103원입니다.",
-      "price": 61030,
-      "normalPrice": 73986,
-      "discountPercent": 17.51,
-      "tier": "10",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "별도 쿠폰이나 회원 한정 표시는 확인되지 않았습니다. 가격과 배송 조건은 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 73,986원(2026년 12월 28일 기준).",
-      "checkedAt": "2026-12-28 20:40 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "냉동 보관이 필요한 대용량입니다. 표시된 소비기한 또는 유통기한은 2027년 5월 9일 또는 그 이후입니다. 냉동실 공간과 표시 기한 안에 먹을 수 있는 양인지 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
-      "url": "https://link.coupang.com/a/jQKKeqarfg",
-      "badge": "10%대",
-      "image": "img/dongwon-yubu-500x10.jpg"
-    },
-    {
-      "id": "bibigo-namdo-1200x8",
-      "itemId": "9167985708-29608450900",
-      "title": "비비고 남도식 썰은 배추김치 1.2kg × 8개",
-      "options": [
-        "냉장 1.2kg × 8개"
-      ],
-      "summary": "총 9.6kg으로 100g당 약 964원입니다.",
-      "price": 92540,
-      "normalPrice": 117930,
-      "discountPercent": 21.53,
-      "tier": "20",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "별도 쿠폰이나 회원 한정 표시는 확인되지 않았습니다. 가격과 배송 조건은 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 117,930원(2026년 12월 28일 기준).",
-      "checkedAt": "2026-12-28 18:41 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "냉장 보관이 필요한 대용량입니다. 냉장고 공간과 표시 기한 안에 먹을 수 있는 양인지 확인하세요. 과거 쿠폰과 배송비 반영 여부는 미확인입니다.",
-      "url": "https://link.coupang.com/a/jQCbyAvOaO",
-      "badge": "20%대",
-      "image": "img/bibigo-namdo-1200x8.jpg"
     },
     {
       "id": "trueliving-tl-ov120",
@@ -263,31 +88,6 @@
       "image": "img/trueliving-tl-ov120.jpg"
     },
     {
-      "id": "pulmuone-jjajang-660x16",
-      "itemId": "111268950-29608983411",
-      "title": "풀무원 직화짜장면 2인분 660g × 16개",
-      "options": [
-        "냉장 660g × 16개 (총 32인분)"
-      ],
-      "summary": "쿠폰 적용 시 2인분 한 팩에 4,740원, 1인분에 2,370원입니다.",
-      "price": 75840,
-      "normalPrice": 109973,
-      "discountPercent": 31.04,
-      "tier": "30",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "6,650원 쿠폰이 1회 적용된 가격입니다. 계정과 시점에 따라 쿠폰, 배송비와 가격이 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 109,973원(2026년 12월 28일 기준).",
-      "checkedAt": "2026-12-28 18:15 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "과거 쿠폰과 배송비 반영 여부는 미확인입니다. 총 32인분 대용량입니다. 냉장 보관 공간과 기한 내 소비 가능 여부를 먼저 확인하세요.",
-      "url": "https://link.coupang.com/a/jQz9st2IE0",
-      "badge": "30%대",
-      "image": "img/pulmuone-jjajang-660x16.jpg"
-    },
-    {
       "id": "pocachip-cheese-60x2",
       "itemId": "9702148649-29028525565",
       "title": "포카칩 오리온 황치즈 60g × 2개",
@@ -311,31 +111,6 @@
       "url": "https://link.coupang.com/a/jQxYVWyTme",
       "badge": "20%대",
       "image": "img/pocachip-cheese-60x2.jpg"
-    },
-    {
-      "id": "banchan-ogurakji-10",
-      "itemId": "6148657328-29609074035",
-      "title": "반찬단지 오그락지 1kg × 10개",
-      "options": [
-        "1kg × 10개"
-      ],
-      "summary": "총 10kg을 냉장 보관해야 하는 대용량 상품입니다.",
-      "price": 41300,
-      "normalPrice": 54633,
-      "discountPercent": 24.4,
-      "tier": "20",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "확인 당시 별도 쿠폰 표시는 없었습니다. 가격, 쿠폰과 배송비는 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 54,633원(2026년 12월 28일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
-      "checkedAt": "2026-12-28 12:50 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "소량만 필요하다면 부담스러운 양입니다. 냉장실 공간과 소비기한 안에 먹을 수 있는 양을 확인하세요.",
-      "url": "https://link.coupang.com/a/jQcRaQcdJQ",
-      "badge": "20%대",
-      "image": "img/banchan-ogurakji-10.jpg"
     },
     {
       "id": "fontana-mushroom-6",
@@ -363,56 +138,6 @@
       "image": "img/fontana-mushroom-6.jpg"
     },
     {
-      "id": "ottogi-jjolmyeon-20",
-      "itemId": "130365372-29608987789",
-      "title": "면사랑 오뚜기 생쫄면 4인가족세트 904g × 20개",
-      "options": [
-        "904g × 20개"
-      ],
-      "summary": "총 20개, 18,080g을 모두 냉장 보관해야 하는 대용량 상품입니다.",
-      "price": 135000,
-      "normalPrice": 157038,
-      "discountPercent": 14.03,
-      "tier": "10",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "확인 당시 별도 쿠폰이나 회원 전용 가격 표시는 없었습니다. 가격과 배송비는 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 157,038원(2026년 12월 29일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
-      "checkedAt": "2026-12-29 16:17 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "소량만 필요하면 부담스러운 양입니다. 냉장 보관 공간과 소비기한 안에 먹을 수 있는 양, 결제 총액을 확인하세요.",
-      "url": "https://link.coupang.com/a/jP6rEaFS0W",
-      "badge": "10%대",
-      "image": "img/ottogi-jjolmyeon-20.jpg"
-    },
-    {
-      "id": "ottogi-meatcombo-25",
-      "itemId": "7458489272-29609139371",
-      "title": "오뚜기 고구마크러스트 피자 미트콤보 (냉동) 497g × 1개입 × 25박스",
-      "options": [
-        "497g × 1개입 × 25박스"
-      ],
-      "summary": "총 25박스, 12,425g을 모두 냉동 보관해야 하는 대용량 상품입니다.",
-      "price": 168300,
-      "normalPrice": 198014,
-      "discountPercent": 15.01,
-      "tier": "10",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "확인가는 5,730원 쿠폰을 한 번 적용한 금액입니다. 가격과 쿠폰, 배송비는 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 198,014원(2026년 12월 28일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
-      "checkedAt": "2026-12-28 10:52 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "소량만 필요하면 부담스러운 양입니다. 냉동 보관 공간과 소비기한 안에 먹을 수 있는 양, 결제 총액을 확인하세요.",
-      "url": "https://link.coupang.com/a/jP4oGMu21s",
-      "badge": "10%대",
-      "image": "img/ottogi-meatcombo-25.jpg"
-    },
-    {
       "id": "homeblin-b144-4",
       "itemId": "8629154032-27287286870",
       "title": "홈블린 대용량 자동 클리너 변기세정제 위생줄 포함 B144 320g × 4개",
@@ -436,56 +161,6 @@
       "url": "https://link.coupang.com/a/jPZ6pXYyiq",
       "badge": "10%대",
       "image": "img/homeblin-b144-4.png"
-    },
-    {
-      "id": "hakoya-soba-12",
-      "itemId": "6048463720-29608592513",
-      "title": "HAKOYA 살얼음 동동 냉메밀소바 냉동 948g 2인분 × 12개 (총 24인분)",
-      "options": [
-        "948g × 12개"
-      ],
-      "summary": "두 명이 먹을 분량을 12팩 묶어 총 24인분입니다.",
-      "price": 53680,
-      "normalPrice": 108441,
-      "discountPercent": 50.5,
-      "tier": "40up",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "확인 당시 별도 쿠폰 표시는 없었습니다. 가격, 쿠폰과 배송비는 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 108,441원(2026년 12월 28일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
-      "checkedAt": "2026-12-28 09:52 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "냉동 보관할 양이 총 11.376kg입니다. 냉동실 공간과 소비기한 안에 먹을 수 있는 양을 먼저 확인하세요.",
-      "url": "https://link.coupang.com/a/jPZ36tgWIe",
-      "badge": "핫딜",
-      "image": "img/hakoya-soba-12.jpg"
-    },
-    {
-      "id": "uno-hotdog-125",
-      "itemId": "185344677-29608994142",
-      "title": "오뚜기 UNO 오리지널 핫도그 냉동 80g × 5개입 × 25개",
-      "options": [
-        "80g × 5개입 × 25개"
-      ],
-      "summary": "총 125개, 10kg을 한꺼번에 냉동 보관해야 하는 대용량 상품입니다.",
-      "price": 129910,
-      "normalPrice": 180233,
-      "discountPercent": 27.92,
-      "tier": "20",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "확인가는 2,960원 쿠폰을 한 번 적용한 금액입니다. 가격과 쿠폰, 배송비는 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 180,233원(2026년 12월 28일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
-      "checkedAt": "2026-12-28 08:19 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "소량만 필요하면 부담스러운 양입니다. 냉동 보관 공간과 소비기한 안에 먹을 수 있는 양, 결제 총액을 확인하세요.",
-      "url": "https://link.coupang.com/a/jPTyc0tvSC",
-      "badge": "20%대",
-      "image": "img/uno-hotdog-125.jpg"
     },
     {
       "id": "lock-tritan-2100x2",
@@ -536,31 +211,6 @@
       "url": "https://link.coupang.com/a/jPAenIQ75w",
       "badge": "20%대",
       "image": "img/stanley-blossom-354.jpg"
-    },
-    {
-      "id": "pulmuone-natto-64",
-      "itemId": "1392584702-29609154262",
-      "title": "풀무원 국내산 콩 생나또 49.5g × 8개입 × 8개",
-      "options": [
-        "49.5g × 8개입 × 8개 (총 64개)"
-      ],
-      "summary": "냉장 보관하며 소비기한 안에 64개를 드실 수 있는 분께 적합합니다.",
-      "price": 55250,
-      "normalPrice": 78059,
-      "discountPercent": 29.22,
-      "tier": "20",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "확인 당시 별도 쿠폰 표시는 없었습니다. 가격, 배송비는 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 78,059원(2026년 12월 28일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
-      "checkedAt": "2026-12-28 03:09 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "상품에 표시된 소비기한은 2027년 1월 3일 또는 그 이후입니다. 주문 전 소비기한과 냉장 보관 공간을 확인하세요.",
-      "url": "https://link.coupang.com/a/jPvZosFfIi",
-      "badge": "20%대",
-      "image": "img/pulmuone-natto-64.jpg"
     },
     {
       "id": "margaret-176x2",
@@ -663,31 +313,6 @@
       "image": "img/maison-curtain-medium.jpg"
     },
     {
-      "id": "oz-jjajang-180x56",
-      "itemId": "8364042551-29304157485",
-      "title": "오즈키친 오뚜기 직화고추짜장 180g × 56개",
-      "options": [
-        "180g × 56개"
-      ],
-      "summary": "180g × 56개",
-      "price": 95270,
-      "normalPrice": 145873,
-      "discountPercent": 34.69,
-      "tier": "30",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송입니다.",
-      "conditions": "별도 쿠폰 없이 확인한 95,270원은 평균보다 약 34.69% 낮습니다. 가격과 재고는 바뀔 수 있고 쿠폰과 배송비는 계정별로 다를 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 145,873원(2026년 12월 28일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
-      "checkedAt": "2026-12-28 23:07 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "소비기한은 2027년 4월 2일 또는 그 이후로 표시됩니다. 56개 묶음이므로 기한 안에 먹을 수 있는 양인지 살펴보세요. 결제 전 재고와 배송비 포함 총액을 확인하세요.",
-      "url": "https://link.coupang.com/a/jN8p4QKzEy",
-      "badge": "30%대",
-      "image": "img/oz-jjajang-180x56.png"
-    },
-    {
       "id": "pulmuone-aglio-144x10",
       "itemId": "7240127905-29306310286",
       "title": "풀무원 알리오 올리오 파스타 144g × 10개",
@@ -761,93 +386,6 @@
       "url": "https://link.coupang.com/a/jNz7sHhZAq",
       "badge": "10%대",
       "image": "img/sponge-10.png"
-    },
-    {
-      "id": "apple-1500x5",
-      "unit": {
-        "n": 5,
-        "name": "1팩"
-      },
-      "itemId": "6283834976-29608427304",
-      "title": "다조은 고산지 사과 소과 8-9입 1.5kg × 5개",
-      "options": [
-        "1.5kg × 5개"
-      ],
-      "summary": "1.5kg × 5개",
-      "price": 51260,
-      "normalPrice": 101687,
-      "discountPercent": 49.59,
-      "tier": "40up",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "확인한 계정에서 5팩에 51,260원으로 팩당 10,252원입니다. 별도 쿠폰이나 회원 한정 표시는 없었습니다. 계정과 지역, 주문 시점에 따라 가격과 배송 조건이 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 101,687원(2026년 12월 24일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
-      "checkedAt": "2026-12-28 19:07 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "총 7.5kg입니다. 보관 공간과 결제 총액을 확인하세요.",
-      "url": "https://link.coupang.com/a/jNambZ7ig0",
-      "badge": "핫딜",
-      "image": "img/apple-1500x5.jpg"
-    },
-    {
-      "id": "pineapple-198x24",
-      "unit": {
-        "n": 24,
-        "name": "1컵"
-      },
-      "itemId": "1464561987-19233097927",
-      "title": "돌 후룻컵 스위티오 파인애플컵 198g × 1개입 × 24개",
-      "options": [
-        "198g × 1개입 × 24개"
-      ],
-      "summary": "198g × 1개입 × 24개",
-      "price": 40010,
-      "normalPrice": 51251,
-      "discountPercent": 21.93,
-      "tier": "20",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "확인 당시 가격은 40,010원입니다. 가격과 배송 혜택은 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 51,251원(2026년 12월 28일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
-      "checkedAt": "2026-12-29 00:11 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "24개 묶음이라 보관 공간이 필요합니다. 구매 전 재고와 소비기한, 결제 총액을 확인하세요.",
-      "url": "https://link.coupang.com/a/jM54Ua5EZ2",
-      "badge": "20%대",
-      "image": "img/pineapple-198x24.jpg"
-    },
-    {
-      "id": "pulmuone-noodle-10",
-      "unit": {
-        "n": 20,
-        "name": "1인분"
-      },
-      "itemId": "111268957-29609171682",
-      "title": "풀무원 평양 냉면 2인분 846g × 10개",
-      "options": [
-        "846g × 10개"
-      ],
-      "summary": "846g × 10개",
-      "price": 43050,
-      "normalPrice": 52157,
-      "discountPercent": 17.46,
-      "tier": "10",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "2026년 12월 29일 16시 17분 확인 당시 43,050원으로, 최근 3주 평균보다 약 17.46% 낮습니다. 별도 쿠폰 표시는 없었습니다. 가격과 배송 조건은 확인 시점 기준이며 계정, 지역, 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 52,157원(2026년 12월 29일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
-      "checkedAt": "2026-12-29 16:17 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "냉장 보관하는 10개 묶음이라 혼자 드시기에는 양이 많을 수 있습니다. 냉장고 여유 공간과 소비기한, 결제 총액을 확인하세요.",
-      "url": "https://link.coupang.com/a/jM3UW96Sv6",
-      "badge": "10%대",
-      "image": "img/pulmuone-noodle-10.jpg"
     },
     {
       "id": "doble-pink-m",
