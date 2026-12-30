@@ -92,3 +92,9 @@ a(tubeCard({},{}).includes('class="go"'))
 for(const [v,d] of [[{url:''},{}],[{},{stock:'품절'}],[{item:'3-4'},{}]])a(!tubeCard(v,d).includes('class="go"'))
 for(const f of files)a(fs.readFileSync(root+'/'+f,'utf8').includes('property="og:image"'),f)
 console.log('YouTube page links and share previews OK')
+// 쿠팡 파트너스 최종 승인 반려(2026-12-29): 쿠팡 링크가 실린 쪽과 첫 화면은 본문 맨 처음이 대가성 문구여야 한다
+for(const f of files){
+ const html=fs.readFileSync(root+'/'+f,'utf8'),need=f==='index.html'||/link\.coupang\.com|coupa\.ng/.test(html)
+ a.equal(/<body[^>]*><p id="adtop"[^>]*font:700 17px[^>]*>.*?쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다\.<\/p>/.test(html),need,f)
+}
+console.log('Disclosure at the very top of every page with Coupang links OK')

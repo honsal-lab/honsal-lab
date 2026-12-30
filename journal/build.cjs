@@ -111,3 +111,5 @@ require('./market.cjs')({save,out,data,pages})
 require('./collections.cjs')({out,save})
 require('./youtube.cjs')({out,save,data})
 require('./share.cjs')({out,save,base})
+// 쿠팡 파트너스 최종 승인 반려(2026-12-29): 대가성 문구를 쿠팡 링크가 실린 모든 쪽의 맨 위에 넣는다. 맨 마지막에 부른다
+require('./adtop.cjs')({out,save,data})
