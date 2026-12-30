@@ -59,7 +59,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "비회원 배송비는 미확인입니다. 침대 크기와 구성품, 결제 전 총액을 확인하세요.",
       "url": "https://link.coupang.com/a/jTwvmcnBaC",
-      "badge": "핫딜"
+      "badge": "핫딜",
+      "image": "img/bunny-quilt-ss.jpg"
     },
     {
       "id": "skora-tape-5m",
@@ -83,7 +84,8 @@
       "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
       "caution": "10개용 쿠폰은 이 구성에 적용되지 않습니다. 비회원 배송비는 확인하지 못했습니다.",
       "url": "https://link.coupang.com/a/jTyBbvNZVA",
-      "badge": "10%대"
+      "badge": "10%대",
+      "image": "img/skora-tape-5m.jpg"
     },
     {
       "id": "fontana-mushroom-6",
