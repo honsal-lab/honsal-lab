@@ -427,31 +427,6 @@
       "image": "img/stanley-blossom-354.jpg"
     },
     {
-      "id": "margaret-176x2",
-      "itemId": "7649884594-17972723075",
-      "title": "[쿠폰 적용가] 마가렛트 오리지널 8봉입 176g × 2개",
-      "options": [
-        "176g × 2개"
-      ],
-      "summary": "마가렛트를 자주 드시고 쿠폰을 적용받을 수 있는 분께 적합합니다. 간식을 가끔 드신다면 16봉은 많을 수 있습니다.",
-      "price": 3600,
-      "normalPrice": 4160,
-      "discountPercent": 13.46,
-      "tier": "10",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "1,150원 쿠폰을 적용한 가격입니다. 쿠폰과 가격, 배송비는 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 4,160원(2026년 12월 30일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
-      "checkedAt": "2026-12-30 18:12 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "쿠폰이 적용되지 않으면 결제 금액이 높아질 수 있습니다. 쿠폰 적용 여부와 결제 총액을 확인하세요.",
-      "url": "https://link.coupang.com/a/jPtSLrHfiu",
-      "badge": "10%대",
-      "image": "img/margaret-176x2.png"
-    },
-    {
       "id": "chunha-990x2",
       "itemId": "8194744735-19692137490",
       "title": "천하장사 오리지날 간식 소시지 990g × 2개",
