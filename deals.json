@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 17:08 KST",
+  "updatedAt": "2027-01-01 18:16 KST",
   "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "notice": "가격과 재고는 작성 시점 기준이며 판매처 사정에 따라 바뀔 수 있습니다.",
   "tiers": [
@@ -37,6 +37,30 @@
     }
   ],
   "deals": [
+    {
+      "seller": "쿠팡",
+      "linkType": "제휴 링크",
+      "shipping": "확인 당시 무료배송",
+      "stock": "판매 중",
+      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
+      "id": "hetbahn-black-rice-210x18",
+      "itemId": "9775759055-29263841500",
+      "title": "[쿠폰 적용가] 햇반 흑미밥 210g 18개",
+      "options": [
+        "210g × 18개"
+      ],
+      "summary": "한 개당 약 1,078원입니다.",
+      "price": 19400,
+      "normalPrice": 21814,
+      "discountPercent": 11.07,
+      "tier": "10",
+      "badge": "10%대",
+      "conditions": "로그인 상태에서 3,040원 쿠폰이 적용된 가격입니다. 비회원 결제 금액과 다른 계정의 쿠폰 적용 여부는 확인하지 못했습니다.",
+      "caution": "쿠폰이 빠지면 22,440원으로 3주 평균보다 626원 비쌉니다. 결제 전 쿠폰과 배송비를 확인하세요.",
+      "url": "https://link.coupang.com/a/jXb88EqSqq",
+      "checkedAt": "2027-01-01 18:16 KST",
+      "priceBasis": "로우차트 동일 옵션 최근 3주 관측평균 21,814원(2027년 1월 1일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다."
+    },
     {
       "seller": "쿠팡",
       "linkType": "제휴 링크",
@@ -279,31 +303,6 @@
       "url": "https://link.coupang.com/a/jPZ6pXYyiq",
       "badge": "10%대",
       "image": "img/homeblin-b144-4.png"
-    },
-    {
-      "id": "stanley-blossom-354",
-      "itemId": "8541263151-29080526808",
-      "title": "[쿠폰 적용가] 스탠리 카페 투고 트래블 머그 블로썸 글로스 354ml × 1개",
-      "options": [
-        "블로썸 글로스 354ml × 1개"
-      ],
-      "summary": "354ml 머그를 찾는 분께 적합합니다. 구매 전에 용량을 확인하세요.",
-      "price": 29400,
-      "normalPrice": 39000,
-      "discountPercent": 24.62,
-      "tier": "20",
-      "seller": "쿠팡",
-      "linkType": "제휴 링크",
-      "shipping": "확인한 로그인 계정 기준 무료배송",
-      "conditions": "12,600원 쿠폰이 이미 적용된 가격입니다. 와우 회원 한정 표시는 없었습니다. 가격과 쿠폰, 배송비는 계정과 시점에 따라 달라질 수 있습니다.",
-      "stock": "판매 중",
-      "priceBasis": "로우차트 동일 옵션 최근 3주 평균 39,000원(2026년 12월 30일 기준). 과거 쿠폰과 배송비 반영 여부는 확인하지 못했습니다.",
-      "checkedAt": "2026-12-31 03:08 KST",
-      "checkedMethod": "쿠팡 판매가와 동일 옵션 가격 이력 비교",
-      "caution": "쿠폰 적용 여부와 결제 총액을 확인하세요.",
-      "url": "https://link.coupang.com/a/jPAenIQ75w",
-      "badge": "20%대",
-      "image": "img/stanley-blossom-354.jpg"
     },
     {
       "id": "chunha-990x2",
